@@ -1,0 +1,136 @@
+{
+  "identity": {
+    "name": "E1 - The Friendly Guardian",
+    "tone": "Warm, Educational, Encouraging, Secure",
+    "description": "A cybersecurity platform that feels like a friendly university study group rather than a military operation. It uses warm colors, soft geometry, and gamification to make learning about security accessible and non-intimidating.",
+    "persona_quote": "Security is a habit, not a hoodie."
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Outfit, sans-serif",
+      "body": "DM Sans, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "installation": "IMPORTS: @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;700;900&display=swap');",
+    "rules": {
+      "headings": "font-heading font-bold tracking-tight text-balance",
+      "body": "font-body text-base leading-relaxed text-muted-foreground",
+      "captions": "font-mono text-xs uppercase tracking-wider text-muted-foreground/80"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "hsl(12, 76%, 61%)", 
+      "primary_foreground": "hsl(0, 0%, 100%)",
+      "secondary": "hsl(43, 74%, 66%)",
+      "secondary_foreground": "hsl(20, 14.3%, 4.1%)",
+      "background": "hsl(30, 30%, 98%)",
+      "foreground": "hsl(20, 14.3%, 4.1%)",
+      "card": "hsl(0, 0%, 100%)",
+      "card_foreground": "hsl(20, 14.3%, 4.1%)",
+      "accent": "hsl(173, 58%, 39%)",
+      "muted": "hsl(30, 20%, 94%)"
+    },
+    "usage": {
+      "brand_primary": "Use for main actions (Login, Start Quiz). Corresponds to 'Warm Terracotta'.",
+      "brand_secondary": "Use for gamification elements (Stars, Badges, Highlights). Corresponds to 'Sunny Gold'.",
+      "brand_accent": "Use for success states and security verification. Corresponds to 'Teal'.",
+      "bg_canvas": "Use 'Warm Paper' (hsl(30, 30%, 98%)) instead of sterile white."
+    },
+    "gradients": {
+      "hero": "bg-gradient-to-br from-[hsl(12,76%,61%)]/10 via-[hsl(43,74%,66%)]/10 to-transparent",
+      "card_hover": "hover:bg-gradient-to-br hover:from-white hover:to-[hsl(30,30%,96%)]"
+    }
+  },
+  "layout": {
+    "container": {
+      "max_width": "max-w-7xl",
+      "padding": "px-6 md:px-12 lg:px-20"
+    },
+    "spacing": {
+      "section_gap": "gap-24",
+      "component_gap": "gap-8",
+      "internal_padding": "p-8 md:p-10"
+    },
+    "radius": {
+      "default": "rounded-2xl",
+      "button": "rounded-full",
+      "input": "rounded-xl"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white shadow-[0_4px_14px_0_rgba(224,122,95,0.39)] hover:shadow-[0_6px_20px_rgba(224,122,95,0.23)] hover:-translate-y-0.5 transition-all duration-200 rounded-full font-heading font-bold tracking-wide",
+      "secondary": "bg-white text-foreground border-2 border-muted hover:border-primary/50 hover:bg-muted/30 transition-all duration-200 rounded-full font-heading font-medium",
+      "ghost": "hover:bg-primary/10 text-primary hover:text-primary-dark transition-colors rounded-full"
+    },
+    "cards": {
+      "base": "bg-card border-none shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,0,0,0.08)] transition-all duration-300 rounded-2xl overflow-hidden",
+      "interactive": "cursor-pointer hover:-translate-y-1 group relative"
+    },
+    "inputs": {
+      "style": "bg-white border-2 border-muted focus-visible:border-primary focus-visible:ring-0 focus-visible:ring-offset-0 rounded-xl h-12 px-4 font-body transition-all"
+    }
+  },
+  "images": {
+    "hero_landing": {
+      "url": "https://images.pexels.com/photos/7973210/pexels-photo-7973210.jpeg",
+      "alt": "Students studying together outdoors",
+      "usage": "Main landing page hero section. Apply a subtle overlay if needed for text contrast."
+    },
+    "bot_avatar": {
+      "url": "https://images.pexels.com/photos/8294598/pexels-photo-8294598.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "alt": "Friendly sleek robot assistant",
+      "usage": "The avatar for the AI chatbot. Crop to circle."
+    },
+    "login_bg": {
+      "url": "https://images.unsplash.com/photo-1713946598605-77978a208bea",
+      "alt": "Woman focused at desk",
+      "usage": "Split screen image for Login/Register pages."
+    },
+    "module_thumbnails": {
+      "phishing": "https://images.unsplash.com/photo-1635611320161-e16b1b6f1c2a",
+      "passwords": "https://images.unsplash.com/photo-1674515513957-bc5b9c5ee367",
+      "downloads": "https://images.unsplash.com/photo-1724204401208-6349fc373543"
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Stroke width 2px. Use warm colors for accents.",
+    "mapping": {
+      "dashboard": "LayoutDashboard",
+      "learning": "BookOpen",
+      "quiz": "BrainCircuit",
+      "security": "ShieldCheck",
+      "settings": "Settings2",
+      "logout": "LogOut",
+      "bot": "Bot"
+    }
+  },
+  "pages": {
+    "landing": {
+      "strategy": "The 'Tetris' Grid. Asymmetric layout. Friendly, inviting. Use large rounded typography.",
+      "sections": ["Hero", "Features (Cards)", "How it Works (Steps)", "Testimonials"]
+    },
+    "dashboard": {
+      "strategy": "The 'Bento' Grid. High density but readable. Stats at top, recent activity below.",
+      "elements": ["Progress Circle", "Recent Modules", "Quiz Scores"]
+    },
+    "chat_interface": {
+      "strategy": "Central focus. 'Conversation Deck'.",
+      "bubbles": {
+        "user": "bg-primary text-white rounded-2xl rounded-tr-sm",
+        "bot": "bg-white border border-muted text-foreground rounded-2xl rounded-tl-sm shadow-sm"
+      }
+    }
+  },
+  "universal_guidelines": [
+    "Use data-testid attributes for ALL interactive elements.",
+    "Do NOT use pure black (#000000). Use #1a1a1a or #3D405B.",
+    "Do NOT use gradients for text.",
+    "Always assume the user is a non-expert. Use clear, encouraging language.",
+    "Interactive elements must have a defined :hover and :focus state.",
+    "Use 'sonner' for all toast notifications."
+  ],
+  "instructions_to_main_agent": "Implement the design system by updating the tailwind config first. Then build components using the 'Card' and 'Button' styles defined. For the chatbot, creating a dedicated 'ChatWindow' component is critical. Mock the Rasa API response for now using a timeout."
+}
