@@ -192,9 +192,8 @@ class CyberWiseAPITester:
         success, response = self.run_test(
             f"Complete Quiz - {topic}",
             "POST",
-            "quiz/complete",
-            200,
-            params={"topic": topic, "score": score, "total": total}
+            f"quiz/complete?topic={topic}&score={score}&total={total}",
+            200
         )
         if success:
             print(f"🏆 Quiz completed with score: {score}/{total}")
