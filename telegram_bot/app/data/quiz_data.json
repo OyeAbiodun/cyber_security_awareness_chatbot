@@ -746,5 +746,379 @@
         "explanation": "Calendar invitation spam/phishing is growing. Accepting might trigger read receipts or download malware. Links may be malicious. Don't interact - delete and report. Configure calendar to only accept invitations from contacts."
       }
     ]
+  },
+  "two_factor_auth": {
+    "title": "Two-Factor Authentication Quiz",
+    "description": "Test your knowledge of 2FA/MFA security practices",
+    "icon": "🔐",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What are the three main factors used in multi-factor authentication?",
+        "options": [
+          "Password, PIN, and security question",
+          "Something you know, something you have, something you are",
+          "Email, phone, and biometrics",
+          "Username, password, and token"
+        ],
+        "correct_answer": 1,
+        "explanation": "The three authentication factors are: something you KNOW (password/PIN), something you HAVE (phone/security key), and something you ARE (fingerprint/face). True MFA requires at least two different factor types."
+      },
+      {
+        "id": 2,
+        "question": "Which 2FA method is MOST secure against phishing attacks?",
+        "options": [
+          "SMS text message codes",
+          "Email verification codes",
+          "Hardware security keys (like YubiKey)",
+          "Authenticator app codes"
+        ],
+        "correct_answer": 2,
+        "explanation": "Hardware security keys use cryptographic challenge-response and are immune to phishing. Even if attackers create fake login pages, they can't intercept the cryptographic proof. SMS and app codes can be phished on fake sites."
+      },
+      {
+        "id": 3,
+        "question": "What is the main vulnerability of SMS-based 2FA?",
+        "options": [
+          "SMS messages can be delayed",
+          "SIM swapping attacks where attackers port your number",
+          "SMS codes expire too quickly",
+          "Not all phones support SMS"
+        ],
+        "correct_answer": 1,
+        "explanation": "SIM swapping (or SIM hijacking) is when attackers convince your mobile carrier to transfer your number to their SIM card. They can then receive your 2FA codes. This has been used in high-profile cryptocurrency thefts."
+      },
+      {
+        "id": 4,
+        "question": "You lost your phone with your authenticator app. What should you use to regain access?",
+        "options": [
+          "Call the company and provide your password",
+          "Use backup codes you saved when setting up 2FA",
+          "Create a new account",
+          "Wait 30 days for automatic reset"
+        ],
+        "correct_answer": 1,
+        "explanation": "Backup codes (usually 8-10 one-time codes) are provided when you set up 2FA. Store them securely (printed in safe, password manager). Each code works once to regain access when you lose your 2FA device."
+      },
+      {
+        "id": 5,
+        "question": "What does TOTP stand for in authenticator apps?",
+        "options": [
+          "Total Online Protection Token",
+          "Time-based One-Time Password",
+          "Two-Option Password Tool",
+          "Temporary Operational Token Protocol"
+        ],
+        "correct_answer": 1,
+        "explanation": "TOTP (Time-based One-Time Password) generates codes that change every 30 seconds based on the current time and a secret key. Both your device and the server generate the same code independently using synchronized time."
+      },
+      {
+        "id": 6,
+        "question": "Which accounts should you enable 2FA on FIRST (highest priority)?",
+        "options": [
+          "Social media accounts",
+          "Email and password manager",
+          "Gaming accounts",
+          "Shopping websites"
+        ],
+        "correct_answer": 1,
+        "explanation": "Enable 2FA on email first (it's used for password resets of other accounts) and password manager second (it stores all your passwords). Compromising either gives attackers access to everything else."
+      },
+      {
+        "id": 7,
+        "question": "What is 'push notification' 2FA?",
+        "options": [
+          "Receiving a code via push notification",
+          "Approving or denying login attempts on your phone",
+          "SMS messages sent as notifications",
+          "Email alerts about login attempts"
+        ],
+        "correct_answer": 1,
+        "explanation": "Push notification 2FA sends an approve/deny request to your phone when someone tries to log in. You tap approve if it's you, deny if it's not. Risk: users may approve without thinking (notification fatigue)."
+      },
+      {
+        "id": 8,
+        "question": "Why shouldn't you use the same phone for password reset AND 2FA?",
+        "options": [
+          "It's too convenient",
+          "If phone is stolen, attacker has both factors",
+          "It drains battery faster",
+          "Companies don't allow it"
+        ],
+        "correct_answer": 1,
+        "explanation": "If you use SMS for password reset AND 2FA on the same phone, a thief can reset your password (via SMS) and bypass 2FA (also via SMS). Use app-based 2FA instead, and consider a separate device for critical accounts."
+      },
+      {
+        "id": 9,
+        "question": "What percentage of account compromises can be blocked by 2FA according to Microsoft?",
+        "options": [
+          "50%",
+          "75%",
+          "90%",
+          "99.9%"
+        ],
+        "correct_answer": 3,
+        "explanation": "Microsoft reported that 2FA blocks 99.9% of automated account compromise attacks. Even simple 2FA is extremely effective because most attacks are automated and can't bypass the second factor."
+      },
+      {
+        "id": 10,
+        "question": "Where should you store your 2FA backup codes?",
+        "options": [
+          "Screenshot on your phone",
+          "Email them to yourself",
+          "Printed paper in safe or password manager",
+          "Cloud notes unencrypted"
+        ],
+        "correct_answer": 2,
+        "explanation": "Best practices: print and store in physical safe, or store in password manager (encrypted). Never store unencrypted in cloud, email, or screenshots (accessible if device is compromised)."
+      },
+      {
+        "id": 11,
+        "question": "What is a 'security key' like YubiKey?",
+        "options": [
+          "A password stored on a USB drive",
+          "A physical device that proves your identity cryptographically",
+          "A backup password generator",
+          "A key to unlock encrypted files"
+        ],
+        "correct_answer": 1,
+        "explanation": "Security keys are physical devices (USB/NFC) that use public-key cryptography to prove your identity. They generate cryptographic signatures that can't be phished, copied, or intercepted remotely."
+      },
+      {
+        "id": 12,
+        "question": "Can 2FA be bypassed?",
+        "options": [
+          "No, it's completely unbreakable",
+          "Yes, through advanced attacks like real-time phishing or session hijacking",
+          "Only if you share your codes",
+          "Only by the FBI"
+        ],
+        "correct_answer": 1,
+        "explanation": "While 2FA is very effective, sophisticated attacks exist: real-time phishing (man-in-the-middle intercepts codes immediately), session hijacking (stealing cookies), SIM swapping (for SMS). Hardware keys are most resistant."
+      },
+      {
+        "id": 13,
+        "question": "What should you do if you receive an unexpected 2FA code?",
+        "options": [
+          "Ignore it - it's probably a glitch",
+          "Enter it quickly before it expires",
+          "Change your password immediately and check for unauthorized access",
+          "Forward it to the company"
+        ],
+        "correct_answer": 2,
+        "explanation": "Unexpected 2FA codes mean someone has your password and is trying to log in. Immediately change your password, check account activity for unauthorized access, and review your security settings."
+      },
+      {
+        "id": 14,
+        "question": "Which 2FA method works offline?",
+        "options": [
+          "SMS codes",
+          "Email codes",
+          "Push notifications",
+          "Authenticator app (TOTP)"
+        ],
+        "correct_answer": 3,
+        "explanation": "Authenticator apps using TOTP generate codes based on time and a secret key stored locally, so they work without internet. SMS, email, and push notifications all require connectivity."
+      },
+      {
+        "id": 15,
+        "question": "What is 'biometric authentication'?",
+        "options": [
+          "Using passwords based on personal information",
+          "Authentication using physical characteristics like fingerprints or face",
+          "Two-step verification via biology class",
+          "Medical records for identification"
+        ],
+        "correct_answer": 1,
+        "explanation": "Biometric authentication uses unique physical characteristics (fingerprint, face, iris, voice) as the 'something you ARE' factor. Advantages: can't forget, hard to steal. Disadvantages: can't change if compromised."
+      }
+    ]
+  },
+  "malware": {
+    "title": "Malware Types & Protection Quiz",
+    "description": "Test your understanding of malware types and defense strategies",
+    "icon": "🦠",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the main difference between a virus and a worm?",
+        "options": [
+          "Viruses are worse than worms",
+          "Worms self-replicate without human action, viruses need users to spread them",
+          "Viruses only affect Windows, worms affect all systems",
+          "Worms are slower than viruses"
+        ],
+        "correct_answer": 1,
+        "explanation": "Viruses attach to files and need users to open/execute them to spread. Worms self-replicate automatically across networks without human interaction, exploiting vulnerabilities. Both are dangerous but spread differently."
+      },
+      {
+        "id": 2,
+        "question": "What does a Trojan horse malware do?",
+        "options": [
+          "Spreads like a virus through email",
+          "Disguises itself as legitimate software to trick users into installing it",
+          "Encrypts files for ransom",
+          "Only affects computer hardware"
+        ],
+        "correct_answer": 1,
+        "explanation": "Named after the Greek myth, Trojans disguise themselves as useful/legitimate software. Users voluntarily install them, not knowing they contain malicious code that creates backdoors, steals data, or downloads more malware."
+      },
+      {
+        "id": 3,
+        "question": "What is ransomware?",
+        "options": [
+          "Software that demands payment for fake antivirus",
+          "Malware that encrypts files and demands payment for decryption",
+          "Malware that steals money from bank accounts",
+          "Software that holds your internet connection hostage"
+        ],
+        "correct_answer": 1,
+        "explanation": "Ransomware encrypts your files making them inaccessible, then demands payment (usually cryptocurrency) for the decryption key. Famous examples: WannaCry, REvil, Locky. Prevention: backups, updates, email filtering."
+      },
+      {
+        "id": 4,
+        "question": "What does spyware do?",
+        "options": [
+          "Displays unwanted advertisements",
+          "Secretly monitors and steals user activity and information",
+          "Spreads to other computers",
+          "Encrypts your files"
+        ],
+        "correct_answer": 1,
+        "explanation": "Spyware secretly monitors user activity: keystrokes (passwords), screenshots, browsing history, camera/mic access, files. It sends this data to attackers without user knowledge. Often bundled with free software."
+      },
+      {
+        "id": 5,
+        "question": "What is a rootkit?",
+        "options": [
+          "The main folder of malware files",
+          "Malware that hides its presence by modifying the operating system",
+          "Plant-based malware for gardening computers",
+          "The first malware installed on a system"
+        ],
+        "correct_answer": 1,
+        "explanation": "Rootkits gain admin/root access and modify the OS to hide malware presence. They conceal files, processes, and network connections from antivirus. Very difficult to detect and remove - often requires complete system reinstall."
+      },
+      {
+        "id": 6,
+        "question": "Which malware type uses your computer to mine cryptocurrency without permission?",
+        "options": [
+          "Ransomware",
+          "Adware",
+          "Cryptojacker",
+          "Spyware"
+        ],
+        "correct_answer": 2,
+        "explanation": "Cryptojackers hijack your CPU/GPU to mine cryptocurrency for attackers. Signs: high CPU usage, overheating, slow performance, loud fans. Can be browser-based (JavaScript) or installed malware."
+      },
+      {
+        "id": 7,
+        "question": "What is a botnet?",
+        "options": [
+          "A network of robots",
+          "A network of infected computers controlled by attackers",
+          "Automated malware detection system",
+          "A type of antivirus software"
+        ],
+        "correct_answer": 1,
+        "explanation": "A botnet is a network of infected computers (bots/zombies) controlled remotely by attackers. Used for DDoS attacks, spam campaigns, cryptocurrency mining, and click fraud. Famous example: Mirai botnet (2.5M IoT devices)."
+      },
+      {
+        "id": 8,
+        "question": "What is 'scareware'?",
+        "options": [
+          "Malware designed to frighten users",
+          "Fake security alerts tricking users into paying for fake antivirus",
+          "Horror-themed computer games",
+          "Ransomware that threatens to delete files"
+        ],
+        "correct_answer": 1,
+        "explanation": "Scareware shows fake virus alerts ('Your computer has 47 viruses!') to scare users into buying fake antivirus or revealing credit card info. Common via pop-ups. Real antivirus never demands immediate payment via pop-ups."
+      },
+      {
+        "id": 9,
+        "question": "What is fileless malware?",
+        "options": [
+          "Malware that deletes all files",
+          "Malware that runs in memory without writing files to disk",
+          "Malware that only affects folders",
+          "Corrupted file downloads"
+        ],
+        "correct_answer": 1,
+        "explanation": "Fileless malware runs in RAM without writing files to disk, evading traditional antivirus. It exploits legitimate tools (PowerShell, WMI) and lives in memory. Detection requires behavioral analysis and EDR tools."
+      },
+      {
+        "id": 10,
+        "question": "Which file extension is most commonly used for malware?",
+        "options": [
+          ".txt",
+          ".jpg",
+          ".exe",
+          ".pdf"
+        ],
+        "correct_answer": 2,
+        "explanation": ".exe (executable) files can run code directly. Most malware uses .exe, but also .bat, .scr, .vbs, .js. Double extensions (.pdf.exe) hide the real type. Enable 'show file extensions' in Windows to see true file types."
+      },
+      {
+        "id": 11,
+        "question": "What should you do FIRST if you suspect malware infection?",
+        "options": [
+          "Delete all files immediately",
+          "Disconnect from internet/network",
+          "Restart your computer",
+          "Call tech support"
+        ],
+        "correct_answer": 1,
+        "explanation": "Disconnect from internet/network immediately to: stop data theft, prevent malware spread, cut off attacker's remote access. Then boot into safe mode, run antivirus, and assess damage."
+      },
+      {
+        "id": 12,
+        "question": "What is adware?",
+        "options": [
+          "Software that helps create advertisements",
+          "Unwanted software that displays advertisements and tracks browsing",
+          "Software that blocks ads",
+          "Malware that steals ad revenue"
+        ],
+        "correct_answer": 1,
+        "explanation": "Adware displays unwanted ads (pop-ups, banners), changes browser homepage, installs toolbars, and tracks browsing habits. Often bundled with free software. While annoying, it's generally less harmful than other malware types."
+      },
+      {
+        "id": 13,
+        "question": "What does a keylogger record?",
+        "options": [
+          "Only passwords",
+          "Every keystroke you type",
+          "Only banking information",
+          "Only emails"
+        ],
+        "correct_answer": 1,
+        "explanation": "Keyloggers record ALL keystrokes: passwords, credit cards, messages, search queries. Can be software (malware) or hardware (physical device on keyboard cable). Defense: antimalware, on-screen keyboards for passwords, password managers."
+      },
+      {
+        "id": 14,
+        "question": "How do drive-by downloads work?",
+        "options": [
+          "Downloads while driving a car",
+          "Malware automatically downloaded by visiting compromised websites",
+          "Fast download speeds",
+          "Downloading from USB drives"
+        ],
+        "correct_answer": 1,
+        "explanation": "Drive-by downloads exploit browser/plugin vulnerabilities to install malware just by visiting a compromised website - no clicking needed. Defense: keep browsers updated, use ad-blockers, enable click-to-play for plugins."
+      },
+      {
+        "id": 15,
+        "question": "What is the BEST defense against malware?",
+        "options": [
+          "Having expensive antivirus software",
+          "Layered defense: updated software, antivirus, backups, and user awareness",
+          "Never using the internet",
+          "Only using Apple products"
+        ],
+        "correct_answer": 1,
+        "explanation": "No single solution is 100% effective. Best defense is layered: keep software updated (patches vulnerabilities), use antivirus (detection), maintain backups (recovery), practice safe computing (prevention). User awareness is critical."
+      }
+    ]
   }
 }
