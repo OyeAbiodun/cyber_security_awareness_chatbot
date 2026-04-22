@@ -122,6 +122,66 @@ QUIZ_DATA = {
                 ],
                 "correct": 2,
                 "explanation": "Clone phishing involves copying a legitimate email the victim previously received, replacing legitimate links/attachments with malicious ones, and resending it from a spoofed address claiming it's a resend or update."
+            },
+            {
+                "id": 11,
+                "question": "What is the BEST way to verify if a security alert email from 'Microsoft' is legitimate?",
+                "options": [
+                    "Check if the email has the Microsoft logo",
+                    "Look for spelling and grammar errors only",
+                    "Log into your Microsoft account directly through a browser (not email link) to check",
+                    "Call the phone number provided in the email"
+                ],
+                "correct": 2,
+                "explanation": "Always go directly to the service through your browser or official app, never through email links. Logos can be copied, grammar can be perfect, and phone numbers can be fake."
+            },
+            {
+                "id": 12,
+                "question": "An email claims to be from your company's HR department with an 'urgent' password reset link. The sender is hr@your-company.com but you notice the actual email domain is hr@your-c0mpany.com. This is:",
+                "options": [
+                    "Legitimate - HR often uses alternative email addresses",
+                    "A typosquatting phishing attempt using a lookalike domain",
+                    "Just a typo in the company email system",
+                    "An internal test of security awareness"
+                ],
+                "correct": 1,
+                "explanation": "The '0' instead of 'o' is typosquatting - registering domains that look similar to legitimate ones. This is a sophisticated phishing attempt. Always verify the exact domain spelling."
+            },
+            {
+                "id": 13,
+                "question": "You receive a LinkedIn message from a 'recruiter' offering a high-paying job and asking you to click a link to apply. What's the safest approach?",
+                "options": [
+                    "Click the link - it's on LinkedIn so it's safe",
+                    "Research the company independently, verify the recruiter, and apply through official channels",
+                    "Reply with your resume immediately",
+                    "Share the opportunity with friends first"
+                ],
+                "correct": 1,
+                "explanation": "LinkedIn and other social platforms are increasingly used for phishing. Verify the company exists, search for the recruiter on the company's official site, and apply through official job postings only."
+            },
+            {
+                "id": 14,
+                "question": "What is 'CEO fraud' or 'whale phishing'?",
+                "options": [
+                    "Phishing attacks by company CEOs",
+                    "Attacks targeting or impersonating senior executives for financial fraud",
+                    "Phishing emails about whales and marine life",
+                    "Fraudulent job offers from fake CEOs"
+                ],
+                "correct": 1,
+                "explanation": "CEO fraud/whaling targets executives or impersonates them to authorize fraudulent wire transfers or steal sensitive data. Attackers research victims extensively and craft highly convincing emails."
+            },
+            {
+                "id": 15,
+                "question": "An email claims your cloud storage is 95% full and you need to 'upgrade now' by clicking a link. What should make you suspicious?",
+                "options": [
+                    "The urgency and request to click a link rather than logging in normally",
+                    "Cloud services never send storage notifications",
+                    "The mention of percentage (95%)",
+                    "Nothing - this is always legitimate"
+                ],
+                "correct": 0,
+                "explanation": "Urgency tactics combined with embedded links are red flags. Legitimate services show storage warnings when you log in normally. Always access your account directly through bookmarks or typing the URL."
             }
         ]
     },
@@ -248,6 +308,66 @@ QUIZ_DATA = {
                 ],
                 "correct": 1,
                 "explanation": "Never share passwords. Request proper account provisioning or shared credentials from IT. Password sharing violates security policies, creates audit issues, and makes you responsible for others' actions."
+            },
+            {
+                "id": 11,
+                "question": "Which password storage method is MOST secure?",
+                "options": [
+                    "Writing passwords in a notebook kept in your desk",
+                    "Saving passwords in a browser without master password",
+                    "Using a password manager with encryption and master password",
+                    "Storing passwords in a plain text file on your computer"
+                ],
+                "correct": 2,
+                "explanation": "Password managers use strong encryption (AES-256) and require a master password. Browser storage without master password is vulnerable. Plain text files and notebooks can be easily accessed by others."
+            },
+            {
+                "id": 12,
+                "question": "What makes passphrases like 'Correct-Horse-Battery-Staple' strong?",
+                "options": [
+                    "They use common dictionary words",
+                    "They combine length (easy to remember) with randomness (hard to guess)",
+                    "They don't contain numbers or special characters",
+                    "They're from a famous comic"
+                ],
+                "correct": 1,
+                "explanation": "Passphrases combine memorable words in random order, creating length (20+ chars) which is the primary defense against brute force. Adding numbers/symbols makes them even stronger: Correct-Horse-Battery-Staple-2024!"
+            },
+            {
+                "id": 13,
+                "question": "Your password manager is compromised. What should you do FIRST?",
+                "options": [
+                    "Delete the password manager immediately",
+                    "Change your master password from a different, clean device",
+                    "Change all stored passwords one by one",
+                    "Contact the password manager company"
+                ],
+                "correct": 1,
+                "explanation": "First, change the master password from a secure device to lock out attackers. Then systematically change all critical passwords (email, banking, work). Finally, scan for malware and enable 2FA everywhere."
+            },
+            {
+                "id": 14,
+                "question": "What is 'password spraying'?",
+                "options": [
+                    "Using special characters throughout a password",
+                    "Trying commonly-used passwords across many accounts to avoid lockouts",
+                    "Sharing passwords with multiple people",
+                    "Creating passwords with random characters"
+                ],
+                "correct": 1,
+                "explanation": "Password spraying tries common passwords (Password123, Welcome2024) across many accounts rather than many passwords on one account. This avoids account lockouts. Defense: use unique, strong passwords and monitor for unauthorized login attempts."
+            },
+            {
+                "id": 15,
+                "question": "Which factor in multi-factor authentication is LEAST secure against remote attacks?",
+                "options": [
+                    "Hardware security key (YubiKey)",
+                    "Authenticator app (Google Authenticator)",
+                    "SMS text message codes",
+                    "Biometric authentication"
+                ],
+                "correct": 2,
+                "explanation": "SMS is vulnerable to SIM swapping attacks where attackers convince your carrier to transfer your number. Hardware keys and authenticator apps are immune to remote interception. Always use app-based or hardware 2FA when available."
             }
         ]
     },
@@ -374,6 +494,66 @@ QUIZ_DATA = {
                 ],
                 "correct": 1,
                 "explanation": "Check: recent commits (active maintenance), open issues (known problems), community size, official documentation, and developer reputation. Stars can be fake. Look for legitimate ongoing development."
+            },
+            {
+                "id": 11,
+                "question": "You're downloading a legitimate program but your antivirus flags it as a 'false positive'. What should you do?",
+                "options": [
+                    "Ignore the warning and run it anyway - it's a false positive",
+                    "Research the specific warning, check file hash against official hash, and verify from multiple sources before deciding",
+                    "Disable antivirus and try again",
+                    "Delete it immediately without investigation"
+                ],
+                "correct": 1,
+                "explanation": "While false positives happen, investigate thoroughly. Check official forums, compare file hash (SHA-256) with developer's website, scan with multiple AVs (VirusTotal), and research the specific detection. Never blindly disable security."
+            },
+            {
+                "id": 12,
+                "question": "What is a 'hash' in the context of file downloads, and why is it important?",
+                "options": [
+                    "A cooking technique",
+                    "A unique fingerprint of a file that verifies it hasn't been modified",
+                    "The download speed indicator",
+                    "The file compression method"
+                ],
+                "correct": 1,
+                "explanation": "A hash (like SHA-256) is a cryptographic fingerprint. Developers publish official hashes. After downloading, you compute the hash and compare - if they match, the file is authentic and unmodified. Mismatched hashes indicate tampering."
+            },
+            {
+                "id": 13,
+                "question": "You need software that's no longer available on the official site. What's the SAFEST approach?",
+                "options": [
+                    "Download from any mirror site you find",
+                    "Use archive.org or contact the developer for legitimate alternatives",
+                    "Download from torrent sites",
+                    "Use the first Google search result"
+                ],
+                "correct": 1,
+                "explanation": "Archive.org (Wayback Machine) sometimes has legitimate software archives. Contact developers for recommendations. Third-party sites often bundle legitimate software with malware. Consider if you truly need discontinued software."
+            },
+            {
+                "id": 14,
+                "question": "What is 'typosquatting' in relation to downloads?",
+                "options": [
+                    "Typing passwords incorrectly",
+                    "Registering misspelled domain names to distribute malware",
+                    "Compressing files incorrectly",
+                    "Using wrong file extensions"
+                ],
+                "correct": 1,
+                "explanation": "Typosquatting is registering domains similar to legitimate ones (gooogle.com, microsfot.com). Users who misspell URLs land on malicious sites offering infected downloads. Always verify URL spelling carefully."
+            },
+            {
+                "id": 15,
+                "question": "A website offers a 'codec' download to watch a video. This is:",
+                "options": [
+                    "Normal - videos need codecs",
+                    "Likely malware - modern browsers have built-in codecs",
+                    "Required for HD quality",
+                    "A standard security update"
+                ],
+                "correct": 1,
+                "explanation": "The 'codec download' scam was popular in the 2000s and still tricks users. Modern browsers (Chrome, Firefox, Safari) have all necessary codecs built-in. Any site requesting codec downloads is distributing malware."
             }
         ]
     },
@@ -524,6 +704,42 @@ QUIZ_DATA = {
                 ],
                 "correct": 1,
                 "explanation": "Impersonation involves posing as someone with legitimate access (delivery person, maintenance, contractor). Always verify identification, don't hold doors for unknown people, and report suspicious individuals."
+            },
+            {
+                "id": 13,
+                "question": "An attacker calls claiming to be from your company's IT department doing a 'security audit'. They ask which antivirus software you use. Should you answer?",
+                "options": [
+                    "Yes - it's just the software name, not sensitive",
+                    "No - even benign information helps attackers build profiles and plan attacks",
+                    "Yes, but only if they provide a ticket number",
+                    "Answer but ask for their name first"
+                ],
+                "correct": 1,
+                "explanation": "All information helps attackers. Knowing your antivirus helps them craft malware to evade it. Legitimate IT already knows your software configuration. Verify identity through official channels before discussing any system details."
+            },
+            {
+                "id": 14,
+                "question": "What is 'dumpster diving' in social engineering?",
+                "options": [
+                    "Searching trash for confidential documents",
+                    "Looking through social media posts",
+                    "Diving into company databases",
+                    "Collecting email addresses from websites"
+                ],
+                "correct": 0,
+                "explanation": "Dumpster diving is literally searching through trash for printed documents, sticky notes with passwords, organizational charts, or any information useful for attacks. Defense: shred sensitive documents, secure disposal, clean desk policy."
+            },
+            {
+                "id": 15,
+                "question": "You receive a calendar invitation from an unknown sender with a link in the event details. What should you do?",
+                "options": [
+                    "Accept the invitation to see what it's about",
+                    "Delete it without opening and report as spam",
+                    "Click the link to unsubscribe",
+                    "Decline and reply asking who they are"
+                ],
+                "correct": 1,
+                "explanation": "Calendar invitation spam/phishing is growing. Accepting might trigger read receipts or download malware. Links may be malicious. Don't interact - delete and report. Configure calendar to only accept invitations from contacts."
             }
         ]
     }

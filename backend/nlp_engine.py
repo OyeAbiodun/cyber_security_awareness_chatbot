@@ -1,6 +1,12 @@
 import re
 from typing import Dict, List, Tuple
-from enhanced_responses import PASSWORD_RESPONSE, DOWNLOADS_RESPONSE, SOCIAL_ENGINEERING_RESPONSE
+from enhanced_responses import (
+    PASSWORD_RESPONSE, 
+    DOWNLOADS_RESPONSE, 
+    SOCIAL_ENGINEERING_RESPONSE,
+    TWOFACTOR_AUTH_RESPONSE,
+    MALWARE_TYPES_RESPONSE
+)
 
 class SimpleNLPEngine:
     """Simulated NLP engine with rule-based intent matching for cybersecurity topics"""
@@ -29,6 +35,15 @@ class SimpleNLPEngine:
             "ask_password_manager": [
                 r"\b(password manager|password vault|lastpass|1password|bitwarden)\b",
                 r"\b(store.*password|save.*password|manage.*password)\b",
+            ],
+            "ask_2fa": [
+                r"\b(two.?factor|2fa|mfa|multi.?factor|authenticator)\b",
+                r"\b(google authenticator|authentication app|yubikey|security key)\b",
+            ],
+            "ask_malware": [
+                r"\b(malware|virus|worm|trojan|spyware|adware)\b",
+                r"\b(malicious software|computer virus|infection|infected)\b",
+                r"\b(rootkit|keylogger|botnet|cryptojacker)\b",
             ],
             "ask_downloads": [
                 r"\b(download|downloads|downloading|file download)\b",
@@ -211,6 +226,12 @@ A password manager is software that securely stores and manages all your passwor
 • Monitors data breaches
 
 Want to learn more about password security? Ask me about 'password best practices'!""",
+            ],
+            "ask_2fa": [
+                TWOFACTOR_AUTH_RESPONSE,
+            ],
+            "ask_malware": [
+                MALWARE_TYPES_RESPONSE,
             ],
             "ask_downloads": [
                 DOWNLOADS_RESPONSE,

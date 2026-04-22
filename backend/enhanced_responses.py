@@ -702,3 +702,482 @@ You have the RIGHT to:
 You are the last line of defense. Technical controls fail. Awareness and vigilance are your best tools against social engineering.
 
 Want to test your social engineering defense skills? Type 'start quiz' for the Social Engineering Quiz! 🎯"""
+
+TWOFACTOR_AUTH_RESPONSE = """🔐 **Two-Factor Authentication (2FA/MFA) - Deep Dive**
+
+**What It Is:**
+Two-Factor Authentication (2FA) or Multi-Factor Authentication (MFA) requires at least two independent credentials to verify your identity:
+
+**The Three Authentication Factors:**
+1. **Something you KNOW** - Password, PIN, security question
+2. **Something you HAVE** - Phone, security key, smart card
+3. **Something you ARE** - Fingerprint, face recognition, iris scan
+
+**2FA Security Levels (Best to Least Secure):**
+
+**🥇 Tier 1: Hardware Security Keys**
+• Physical devices (YubiKey, Titan Security Key, Thetis)
+• Uses cryptographic proof
+• Immune to phishing (can't be remotely stolen)
+• Works offline
+• Most secure option available
+
+**How it works:** Plug into USB/NFC, tap button, cryptographic challenge-response
+**Cost:** $25-75 per key
+**Best for:** High-value accounts, IT professionals, executives
+
+**🥈 Tier 2: Authenticator Apps**
+• Google Authenticator, Microsoft Authenticator, Authy, 1Password
+• Generates time-based codes (TOTP - Time-based One-Time Password)
+• Works offline after setup
+• More secure than SMS
+
+**How it works:** App generates 6-digit code that changes every 30 seconds
+**Cost:** Free
+**Best for:** Most users, daily accounts
+
+**🥉 Tier 3: Push Notifications**
+• Duo Mobile, Microsoft Authenticator push
+• Approve/deny login requests on phone
+• Convenient but requires internet
+• Vulnerable to notification fatigue
+
+**How it works:** Login attempt → notification on phone → tap approve
+**Risk:** Users may approve without thinking
+**Best for:** Convenience with moderate security
+
+**⚠️ Tier 4: SMS Text Messages**
+• 6-digit code sent via text
+• Better than nothing but has vulnerabilities
+• Susceptible to SIM swapping, SS7 attacks
+
+**How it works:** Login → code texted to phone → enter code
+**Vulnerabilities:**
+• SIM swapping (attacker convinces carrier to port your number)
+• SS7 protocol interception
+• Phone number portability exploits
+**Use only if:** No better option available
+
+**❌ Tier 5: Email Codes**
+• Code sent to email address
+• Only as secure as email account
+• Not recommended
+
+**Least secure:** If email is compromised, 2FA is useless
+
+**Why 2FA Matters:**
+
+**Statistics:**
+• 99.9% of account compromise attacks can be blocked by 2FA (Microsoft)
+• 80% of breaches involve weak/stolen passwords
+• 2FA reduces unauthorized access by 96%
+
+**Real-World Protection:**
+Even if password is:
+• Phished
+• Leaked in data breach
+• Keylogged
+• Guessed
+...attacker still can't access account without second factor
+
+**Where to Enable 2FA (Priority Order):**
+
+**🔴 Critical (Enable NOW):**
+1. Email accounts (Gmail, Outlook) - keys to everything
+2. Password manager - protects all other passwords
+3. Banking & financial accounts
+4. Cryptocurrency wallets
+5. Work/corporate accounts
+
+**🟡 Important (Enable Soon):**
+6. Social media (Facebook, Twitter, Instagram, LinkedIn)
+7. Cloud storage (Google Drive, Dropbox, iCloud)
+8. Shopping sites (Amazon, PayPal, eBay)
+9. Healthcare portals
+10. Government services
+
+**🟢 Recommended (Enable When Possible):**
+11. Gaming accounts (Steam, PlayStation, Xbox)
+12. Streaming services (Netflix, Spotify)
+13. Forums and communities
+14. Any account with personal data
+
+**Setting Up 2FA:**
+
+**Step-by-Step for Authenticator App:**
+1. Go to account security settings
+2. Select "Two-factor authentication" or "2-Step Verification"
+3. Choose "Authenticator app" method
+4. Scan QR code with your app
+5. Enter 6-digit code to confirm
+6. **SAVE BACKUP CODES** (critical!)
+7. Test by logging out and back in
+
+**Step-by-Step for Security Key:**
+1. Purchase hardware key (YubiKey recommended)
+2. Account settings → Security → Add security key
+3. Insert key when prompted
+4. Tap button to register
+5. Register backup key (keep in safe place)
+6. Remove SMS/email 2FA if possible
+
+**Backup Codes - DON'T SKIP THIS!**
+
+**What they are:** One-time use codes (usually 8-10 per account)
+**When you need them:** Phone lost/broken, app deleted, security key unavailable
+
+**How to store:**
+✓ Print and keep in safe/lockbox
+✓ Store in password manager
+✓ Keep in bank safe deposit box
+❌ DON'T screenshot and leave on phone
+❌ DON'T email to yourself
+❌ DON'T store in cloud notes unencrypted
+
+**Common 2FA Mistakes:**
+
+❌ **Using SMS when better options exist**
+❌ **Not saving backup codes**
+❌ **Using same phone for password reset and 2FA**
+❌ **Approving push notifications without thinking**
+❌ **Not having backup authentication method**
+❌ **Disabling 2FA for convenience**
+❌ **Only protecting some accounts**
+
+**Advanced: Multiple 2FA Methods**
+
+Best practice: Register multiple methods:
+• Primary: Authenticator app
+• Backup: Security key  
+• Emergency: Backup codes (printed)
+• Last resort: SMS (if no other option)
+
+**Defeating 2FA Attacks:**
+
+**Attack: Phishing**
+Fake login pages that steal password AND 2FA code
+*Defense:* Hardware keys are immune; authenticator app codes expire quickly
+
+**Attack: SIM Swapping**
+Attacker ports your number to their SIM card
+*Defense:* Use app-based 2FA, not SMS; add carrier PIN
+
+**Attack: Social Engineering**
+Tricking you into revealing codes
+*Defense:* Never share codes; they're single-use for YOUR login only
+
+**Attack: Session Hijacking**
+Stealing authenticated session cookie
+*Defense:* Log out when done; use private browsing for sensitive sites
+
+**Attack: Man-in-the-Middle**
+Intercepting login in real-time
+*Defense:* Hardware keys prevent this; verify HTTPS; avoid public Wi-Fi for sensitive logins
+
+**2FA for Different Account Types:**
+
+**Personal Email:**
+• Authenticator app minimum
+• Security key ideal
+• SMS if only option
+• Never email codes
+
+**Banking:**
+• Security key preferred
+• Bank's app with biometrics
+• Hardware token if bank provides
+• Avoid SMS if possible
+
+**Work Accounts:**
+• Follow company policy
+• Security key for admins
+• Authenticator app standard
+• Push notifications acceptable
+
+**Social Media:**
+• Authenticator app recommended
+• SMS better than nothing
+• Enable login alerts
+
+**Troubleshooting 2FA:**
+
+**Problem: Lost phone with authenticator**
+Solution: Use backup codes → Set up new device → Generate new backup codes
+
+**Problem: Security key not working**
+Solution: Try USB-A vs USB-C port; check if NFC enabled; use backup key
+
+**Problem: Codes don't match**
+Solution: Check phone time is correct (TOTP needs accurate time); resync in app settings
+
+**Problem: Locked out with no backup**
+Solution: Account recovery process (varies by service); may take days/weeks
+
+**The Bottom Line:**
+
+2FA is **THE** most effective security measure you can take:
+• Free or cheap ($20-50 for hardware keys)
+• Takes 5 minutes to set up
+• Blocks 99.9% of automated attacks
+• Simple to use daily
+• Worth the small inconvenience
+
+**Remember:** The best 2FA is the one you'll actually use. Even SMS 2FA is better than none!
+
+Want to test your 2FA knowledge? Try our Password Security Quiz!"""
+
+MALWARE_TYPES_RESPONSE = """🦠 **Malware Types - Complete Guide**
+
+**What is Malware?**
+MALicious softWARE - any software intentionally designed to cause damage, steal data, or gain unauthorized access to systems.
+
+**Major Malware Categories:**
+
+**1. VIRUS** 🦠
+*What:* Malicious code that attaches to legitimate files/programs
+*How it spreads:* Requires human action (opening infected file)
+*Damage:* Corrupts files, spreads to other files
+*Example:* ILOVEYOU virus (2000) - $15 billion damage
+*Detection:* Antivirus signature matching
+*Prevention:* Don't open suspicious attachments, keep AV updated
+
+**2. WORM** 🐛
+*What:* Self-replicating malware that spreads automatically
+*How it spreads:* No human interaction needed, exploits vulnerabilities
+*Damage:* Network congestion, data theft, system crashes
+*Example:* Conficker worm (2008) - 15 million computers infected
+*Detection:* Network monitoring, unusual traffic
+*Prevention:* Patch systems, firewall rules, network segmentation
+
+**3. TROJAN HORSE** 🐴
+*What:* Disguises as legitimate software to trick users
+*How it spreads:* User installs thinking it's legitimate
+*Damage:* Backdoor access, data theft, downloads more malware
+*Example:* Emotet banking trojan
+*Detection:* Behavioral analysis, digital signatures
+*Prevention:* Download only from official sources, verify publisher
+
+**4. RANSOMWARE** 🔒
+*What:* Encrypts files and demands payment for decryption key
+*How it spreads:* Phishing emails, exploit kits, Remote Desktop attacks
+*Damage:* Data loss, business disruption, financial loss
+*Examples:*
+• WannaCry (2017) - 200,000 victims
+• REvil - $70M ransom demand
+• Colonial Pipeline (2021)
+*Detection:* Behavioral monitoring for encryption activity
+*Prevention:*
+✓ Regular backups (3-2-1 rule)
+✓ Patch systems immediately
+✓ Email filtering
+✓ User training
+✓ Network segmentation
+✓ Least privilege access
+
+**5. SPYWARE** 👁️
+*What:* Secretly monitors and steals user activity
+*How it spreads:* Bundled with free software, malicious websites
+*What it steals:*
+• Keystrokes (passwords, credit cards)
+• Screen captures
+• Browsing history
+• Personal files
+• Microphone/camera access
+*Example:* Pegasus spyware (NSO Group)
+*Detection:* Anti-spyware tools, unusual network activity
+*Prevention:* Malware protection, privacy settings, careful downloads
+
+**6. ADWARE** 📢
+*What:* Displays unwanted advertisements
+*How it spreads:* Free software bundles, browser extensions
+*Damage:* System slowdown, privacy invasion, leads to worse malware
+*Signs:* Pop-ups, browser redirects, new toolbars
+*Detection:* Ad-blocker reports, malware scanner
+*Prevention:* Custom install (uncheck extras), ad-blocker, review permissions
+
+**7. ROOTKIT** 👻
+*What:* Hides malware presence by modifying operating system
+*How it works:* Gains admin/root access, conceals files/processes
+*Danger level:* EXTREME - very difficult to detect/remove
+*Detection:* Rootkit-specific scanners, boot-time scans
+*Removal:* Often requires complete system reinstall
+*Prevention:* Don't run untrusted code as admin, kernel protection
+
+**8. KEYLOGGER** ⌨️
+*What:* Records every keystroke
+*Purpose:* Steal passwords, credit cards, messages
+*Types:*
+• Software keyloggers (installed malware)
+• Hardware keyloggers (physical device on keyboard cable)
+*Detection:* Security software, unusual processes, on-screen keyboard for passwords
+*Prevention:* Antimalware, virtual keyboards, password managers (auto-fill)
+
+**9. BOTNET** 🤖
+*What:* Network of infected computers controlled remotely
+*Used for:*
+• DDoS attacks
+• Spam campaigns
+• Cryptocurrency mining
+• Click fraud
+*Signs your computer is in botnet:*
+• Slow performance
+• High network usage
+• Fan running constantly
+• Emails you didn't send
+*Example:* Mirai botnet - 2.5M IoT devices
+*Prevention:* Keep software updated, strong passwords on IoT, network monitoring
+
+**10. CRYPTOJACKER** 💰
+*What:* Uses your computer resources to mine cryptocurrency
+*How it works:* Runs mining scripts in background
+*Signs:*
+• CPU at 100% when idle
+• Computer overheating
+• Fans running loud
+• Increased electricity bill
+• System lag
+*Detection:* Task manager (unusual processes), network monitoring
+*Prevention:* Ad-blockers, anti-malware, browser extensions that block mining scripts
+
+**11. FILELESS MALWARE** 👻
+*What:* Runs in memory without writing files to disk
+*Why it's dangerous:* Evades traditional antivirus
+*How it works:* Exploits PowerShell, WMI, legitimate tools
+*Detection:* Behavioral analysis, EDR (Endpoint Detection and Response)
+*Prevention:* Disable/restrict PowerShell, application whitelisting, patch management
+
+**12. SCAREWARE** 😱
+*What:* Fake security alerts claiming your computer is infected
+*Purpose:* Trick you into paying for fake antivirus or revealing credit card info
+*Examples:*
+• "Your computer has 37 viruses!"
+• "Your Windows license expired!"
+• "FBI has locked your computer!"
+*Recognition:* Pop-ups demanding immediate payment, grammatical errors
+*Response:* Close browser (Ctrl+Alt+Del → Task Manager → End browser), run real antivirus
+*Prevention:* Ad-blocker, don't click pop-up alerts, only trust your own installed security software
+
+**Malware Infection Vectors:**
+
+**How Malware Gets On Your System:**
+
+1. **Phishing Emails** (40% of infections)
+   • Malicious attachments (.exe, .zip, Office docs with macros)
+   • Links to infected websites
+   
+2. **Malicious Downloads** (30%)
+   • Software from untrusted sources
+   • Pirated software
+   • Fake updates
+   
+3. **Exploit Kits** (15%)
+   • Drive-by downloads from compromised websites
+   • Unpatched software vulnerabilities
+   
+4. **USB Devices** (10%)
+   • Infected USB drives
+   • Auto-run malware
+   
+5. **Other** (5%)
+   • Network worms
+   • Compromised websites
+   • Social engineering
+
+**Signs Your Computer is Infected:**
+
+🚩 Performance issues (slow, crashes, freezes)
+🚩 Strange pop-ups or messages
+🚩 Programs opening by themselves
+🚩 Homepage or search engine changed
+🚩 New toolbars/extensions you didn't install
+🚩 Disabled antivirus
+🚩 Unusual network activity
+🚩 Files disappear or encrypt
+🚩 Mouse moving on its own
+🚩 Passwords no longer work
+🚩 Antivirus finds threats repeatedly
+🚩 Unexpected hard drive activity
+
+**Malware Removal Steps:**
+
+**Immediate Actions:**
+1. **Disconnect from Internet** (stop data theft/spread)
+2. **Boot into Safe Mode** (malware may not run)
+3. **Run Full Antivirus Scan**
+4. **Use Anti-Malware Tools** (Malwarebytes, HitmanPro)
+5. **Check Startup Programs** (Task Manager → Startup)
+6. **Review Browser Extensions**
+7. **Clear Temp Files**
+8. **Change Passwords** (from clean device)
+
+**If Severe:**
+• Professional malware removal service
+• Complete system reinstall (nuclear option)
+• Restore from pre-infection backup
+
+**Multi-Layered Defense:**
+
+**Layer 1: Prevention**
+✓ Keep software updated
+✓ Use reputable antivirus
+✓ Enable firewall
+✓ Ad-blocker + script blocker
+✓ Email filtering
+✓ Security awareness training
+
+**Layer 2: Detection**
+✓ Real-time antivirus scanning
+✓ Behavioral analysis
+✓ Network monitoring
+✓ Intrusion detection systems
+✓ Regular scans
+
+**Layer 3: Response**
+✓ Incident response plan
+✓ Backup and recovery
+✓ Malware removal tools
+✓ Forensics capabilities
+✓ Communication protocols
+
+**Best Antimalware Solutions (2024):**
+
+**For Windows:**
+• Bitdefender Total Security
+• Kaspersky Security Cloud
+• Norton 360
+• Malwarebytes Premium
+• Windows Defender (built-in, good baseline)
+
+**For Mac:**
+• Malwarebytes for Mac
+• Intego Mac Premium Bundle
+• Bitdefender Antivirus for Mac
+• macOS XProtect (built-in)
+
+**For Linux:**
+• ClamAV (open source)
+• Sophos for Linux
+• ESET NOD32
+• Comodo
+
+**Free Options:**
+• Windows Defender (Windows)
+• Malwarebytes Free (limited)
+• AVG Free
+• Avast Free
+• ClamAV (Linux)
+
+**Remember:**
+• NO antivirus is 100% effective
+• Layered defense is essential
+• User behavior is the strongest defense
+• Keep everything updated
+• Regular backups are crucial
+• Be suspicious of everything
+
+**The Bottom Line:**
+Malware is constantly evolving. Stay informed, stay protected, stay vigilant!
+
+Want to test your knowledge? Try our Safe Downloads Quiz!"""
+
+# More topics can be added...
