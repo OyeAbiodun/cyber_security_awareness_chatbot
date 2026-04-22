@@ -167,6 +167,56 @@
       "response_key": "vpn_wifi"
     },
     {
+      "intent": "ask_data_privacy",
+      "patterns": [
+        "data privacy",
+        "privacy",
+        "personal data",
+        "gdpr",
+        "ccpa",
+        "data protection",
+        "right to be forgotten",
+        "data minimization",
+        "personal information",
+        "data rights",
+        "privacy policy",
+        "data breach",
+        "data leak",
+        "pii",
+        "sensitive data",
+        "data portability",
+        "anonymization",
+        "pseudonymization"
+      ],
+      "response_key": "data_privacy"
+    },
+    {
+      "intent": "ask_mobile_security",
+      "patterns": [
+        "mobile security",
+        "phone security",
+        "smartphone security",
+        "android security",
+        "ios security",
+        "iphone security",
+        "mobile malware",
+        "phone malware",
+        "smishing",
+        "sms phishing",
+        "sim swap",
+        "sim swapping",
+        "juice jacking",
+        "app permissions",
+        "mobile device",
+        "rooting",
+        "jailbreak",
+        "jailbreaking",
+        "mobile threats",
+        "phone virus"
+      ],
+      "response_key": "mobile_security"
+    },
+    {
       "intent": "start_quiz",
       "patterns": [
         "quiz",

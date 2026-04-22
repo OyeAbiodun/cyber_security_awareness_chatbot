@@ -744,3 +744,14 @@ QUIZ_DATA = {
         ]
     }
 }
+
+
+def get_quiz(topic):
+    """Return quiz dict for the given topic, or None if not found."""
+    return QUIZ_DATA.get(topic)
+
+
+def get_all_topics():
+    """Return list of topic keys."""
+    return list(QUIZ_DATA.keys())
+

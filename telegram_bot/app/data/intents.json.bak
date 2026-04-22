@@ -1,0 +1,214 @@
+{
+  "intents": [
+    {
+      "intent": "greet",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "greetings",
+        "start",
+        "begin"
+      ],
+      "response_key": "greet"
+    },
+    {
+      "intent": "ask_phishing",
+      "patterns": [
+        "phishing",
+        "phish",
+        "suspicious email",
+        "fake email",
+        "scam email",
+        "email scam",
+        "identify phishing",
+        "recognize phishing",
+        "spot phishing",
+        "detect phishing",
+        "spear phishing",
+        "whaling",
+        "clone phishing",
+        "email attack",
+        "fraudulent email"
+      ],
+      "response_key": "phishing"
+    },
+    {
+      "intent": "ask_password",
+      "patterns": [
+        "password",
+        "passwords",
+        "passphrase",
+        "credentials",
+        "pass phrase",
+        "strong password",
+        "secure password",
+        "password security",
+        "password strength",
+        "create password",
+        "password tips"
+      ],
+      "response_key": "password"
+    },
+    {
+      "intent": "ask_password_manager",
+      "patterns": [
+        "password manager",
+        "password vault",
+        "lastpass",
+        "1password",
+        "bitwarden",
+        "dashlane",
+        "store password",
+        "save password",
+        "manage password"
+      ],
+      "response_key": "password"
+    },
+    {
+      "intent": "ask_2fa",
+      "patterns": [
+        "two factor",
+        "2fa",
+        "mfa",
+        "multi factor",
+        "authenticator",
+        "google authenticator",
+        "authentication app",
+        "yubikey",
+        "security key",
+        "two-factor authentication",
+        "multi-factor authentication"
+      ],
+      "response_key": "two_factor_auth"
+    },
+    {
+      "intent": "ask_downloads",
+      "patterns": [
+        "download",
+        "downloads",
+        "downloading",
+        "file download",
+        "safe download",
+        "malware",
+        "virus",
+        "infected file",
+        "trojan",
+        "software download",
+        "download software"
+      ],
+      "response_key": "downloads"
+    },
+    {
+      "intent": "ask_social_engineering",
+      "patterns": [
+        "social engineering",
+        "manipulation",
+        "pretexting",
+        "baiting",
+        "phone scam",
+        "caller",
+        "impersonat",
+        "vishing",
+        "tailgating",
+        "shoulder surfing",
+        "piggybacking",
+        "quid pro quo",
+        "tech support scam"
+      ],
+      "response_key": "social_engineering"
+    },
+    {
+      "intent": "ask_malware",
+      "patterns": [
+        "malware",
+        "virus",
+        "worm",
+        "trojan",
+        "spyware",
+        "adware",
+        "malicious software",
+        "computer virus",
+        "infection",
+        "infected",
+        "rootkit",
+        "keylogger",
+        "botnet",
+        "cryptojacker"
+      ],
+      "response_key": "malware"
+    },
+    {
+      "intent": "ask_ransomware",
+      "patterns": [
+        "ransomware",
+        "ransom",
+        "cryptolocker",
+        "wannacry",
+        "encrypted file",
+        "lock file",
+        "ransom attack"
+      ],
+      "response_key": "ransomware"
+    },
+    {
+      "intent": "ask_vpn",
+      "patterns": [
+        "vpn",
+        "virtual private network",
+        "secure connection",
+        "public wifi",
+        "wifi security",
+        "wi-fi security"
+      ],
+      "response_key": "vpn_wifi"
+    },
+    {
+      "intent": "start_quiz",
+      "patterns": [
+        "quiz",
+        "test",
+        "exam",
+        "assessment",
+        "evaluate",
+        "challenge",
+        "start quiz",
+        "take quiz",
+        "do quiz",
+        "begin quiz"
+      ],
+      "response_key": "quiz"
+    },
+    {
+      "intent": "ask_help",
+      "patterns": [
+        "help",
+        "assist",
+        "guide",
+        "what can you do",
+        "how does this work",
+        "commands",
+        "options",
+        "menu"
+      ],
+      "response_key": "help"
+    },
+    {
+      "intent": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "exit",
+        "quit",
+        "thanks",
+        "thank you",
+        "done"
+      ],
+      "response_key": "goodbye"
+    }
+  ]
+}

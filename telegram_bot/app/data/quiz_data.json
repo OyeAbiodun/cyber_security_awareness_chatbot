@@ -1120,5 +1120,753 @@
         "explanation": "No single solution is 100% effective. Best defense is layered: keep software updated (patches vulnerabilities), use antivirus (detection), maintain backups (recovery), practice safe computing (prevention). User awareness is critical."
       }
     ]
+  },
+  "ransomware": {
+    "title": "Ransomware Defense Quiz",
+    "description": "Test your knowledge on recognizing, preventing, and recovering from ransomware attacks",
+    "icon": "🔐",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is ransomware?",
+        "options": [
+          "A tool to speed up PCs",
+          "Malware that encrypts files and demands payment for decryption",
+          "A type of antivirus",
+          "A browser extension"
+        ],
+        "correct_answer": 1,
+        "explanation": "Ransomware is malicious software that encrypts victim files and demands ransom (usually cryptocurrency) for the decryption key. Modern variants also steal data and threaten to leak it."
+      },
+      {
+        "id": 2,
+        "question": "What is the MOST important protection against ransomware?",
+        "options": [
+          "Paying the ransom quickly",
+          "Regular, tested, offline backups",
+          "Never using the internet",
+          "Using only free software"
+        ],
+        "correct_answer": 1,
+        "explanation": "Regular offline or immutable backups are the single most effective defense. They allow you to restore data without paying attackers. Online-only backups can also be encrypted by ransomware."
+      },
+      {
+        "id": 3,
+        "question": "Your computer screen suddenly shows a message saying your files are encrypted and demanding Bitcoin payment. What should you do FIRST?",
+        "options": [
+          "Pay the ransom immediately",
+          "Disconnect the device from the network to prevent spread",
+          "Restart the computer multiple times",
+          "Open other files to check them"
+        ],
+        "correct_answer": 1,
+        "explanation": "Immediately disconnect from Wi-Fi/ethernet to prevent the ransomware from spreading to shared drives or other network devices. Then report to IT/authorities and restore from backups."
+      },
+      {
+        "id": 4,
+        "question": "Should you pay a ransomware demand?",
+        "options": [
+          "Yes, always - it's the fastest solution",
+          "No - payment doesn't guarantee recovery and funds criminal activity",
+          "Only if the ransom is small",
+          "Only in cryptocurrency"
+        ],
+        "correct_answer": 1,
+        "explanation": "Law enforcement agencies strongly advise against paying. Payment: (1) doesn't guarantee you'll get decryption keys, (2) marks you as a willing payer for future attacks, (3) funds criminal operations, (4) may be illegal in some jurisdictions."
+      },
+      {
+        "id": 5,
+        "question": "How does ransomware typically enter a system?",
+        "options": [
+          "Only through advanced hacking",
+          "Phishing emails, malicious downloads, and unpatched software vulnerabilities",
+          "Only through USB drives",
+          "It appears automatically"
+        ],
+        "correct_answer": 1,
+        "explanation": "Common entry vectors: phishing emails with malicious attachments/links, drive-by downloads, exploit kits targeting unpatched software (especially RDP), and supply-chain compromises."
+      },
+      {
+        "id": 6,
+        "question": "What is 'double extortion' ransomware?",
+        "options": [
+          "Demanding ransom twice",
+          "Encrypting files AND stealing data, threatening to leak it if unpaid",
+          "Targeting two companies at once",
+          "Using two types of encryption"
+        ],
+        "correct_answer": 1,
+        "explanation": "Double extortion combines encryption with data theft. Even if you restore from backups, attackers threaten to publish stolen sensitive data unless paid. This makes backups alone insufficient."
+      },
+      {
+        "id": 7,
+        "question": "Which practice makes ransomware attacks more likely to succeed?",
+        "options": [
+          "Using multi-factor authentication",
+          "Leaving Remote Desktop Protocol (RDP) exposed to the internet with weak passwords",
+          "Keeping software up to date",
+          "Regularly training employees"
+        ],
+        "correct_answer": 1,
+        "explanation": "Exposed RDP is one of the top ransomware entry points. Either disable RDP, put it behind a VPN, enforce MFA, use strong passwords, and limit access by IP."
+      },
+      {
+        "id": 8,
+        "question": "What is the '3-2-1' backup rule?",
+        "options": [
+          "3 passwords, 2 devices, 1 account",
+          "3 copies of data, on 2 different media, with 1 copy offsite/offline",
+          "Backup every 3 days for 2 weeks, 1 month",
+          "3 users, 2 admins, 1 owner"
+        ],
+        "correct_answer": 1,
+        "explanation": "The 3-2-1 rule: keep 3 copies of important data, stored on 2 different media types, with at least 1 copy offsite (or offline/immutable). This protects against ransomware, hardware failure, and disasters."
+      },
+      {
+        "id": 9,
+        "question": "What is 'Ransomware-as-a-Service' (RaaS)?",
+        "options": [
+          "A legitimate cloud service",
+          "A business model where ransomware developers lease their malware to affiliates",
+          "A cybersecurity training program",
+          "An insurance product"
+        ],
+        "correct_answer": 1,
+        "explanation": "RaaS lowers the barrier to entry: developers build the ransomware and take a cut, while affiliates distribute it. This has dramatically increased attack volume and variety."
+      },
+      {
+        "id": 10,
+        "question": "After a ransomware attack, what is the correct recovery approach?",
+        "options": [
+          "Immediately restore to the same machine without investigation",
+          "Isolate, preserve evidence, wipe affected systems, and restore from clean backups",
+          "Just delete the encrypted files",
+          "Only reinstall the OS"
+        ],
+        "correct_answer": 1,
+        "explanation": "Proper recovery: isolate infected systems, preserve forensic evidence, identify the entry point, fully wipe and rebuild affected machines, restore from verified clean backups, and patch the vulnerability that was exploited."
+      },
+      {
+        "id": 11,
+        "question": "Which file types are commonly targeted by ransomware?",
+        "options": [
+          "Only .exe files",
+          "Documents, images, databases, and backups - almost all user files",
+          "Only system files",
+          "Only email files"
+        ],
+        "correct_answer": 1,
+        "explanation": "Modern ransomware encrypts a wide range: Office documents, PDFs, images, videos, databases, source code, virtual machine images, and even attempts to delete or encrypt connected backups."
+      },
+      {
+        "id": 12,
+        "question": "What is an 'immutable backup'?",
+        "options": [
+          "A backup that cannot be changed or deleted for a set period",
+          "A backup made only once",
+          "A very small backup",
+          "A backup stored in the cloud"
+        ],
+        "correct_answer": 0,
+        "explanation": "Immutable backups use write-once-read-many (WORM) storage or object-lock features so backups cannot be modified or deleted - even by ransomware that gained admin credentials."
+      },
+      {
+        "id": 13,
+        "question": "A ransom note offers a 'free decryption of one file to prove it works'. Should you use it?",
+        "options": [
+          "Yes, because it confirms they can decrypt",
+          "It's a manipulation tactic - your priority should still be response and recovery via backups",
+          "Always send 10 files to test",
+          "Ignore it completely"
+        ],
+        "correct_answer": 1,
+        "explanation": "The free decryption is a social-engineering tactic to build trust and pressure you into paying. It doesn't guarantee full decryption will work, nor that data won't be leaked anyway."
+      },
+      {
+        "id": 14,
+        "question": "Which tool can sometimes help recover files without paying?",
+        "options": [
+          "Running more antivirus scans",
+          "Free decryptors from projects like No More Ransom (nomoreransom.org)",
+          "Formatting the hard drive",
+          "Using Task Manager"
+        ],
+        "correct_answer": 1,
+        "explanation": "The No More Ransom Project (a partnership of law enforcement and security companies) provides free decryption tools for many ransomware families. Always check there before considering payment."
+      },
+      {
+        "id": 15,
+        "question": "What is the BEST long-term defense strategy against ransomware?",
+        "options": [
+          "Buying expensive insurance only",
+          "Layered defense: patching, MFA, email filtering, endpoint protection, user training, and tested backups",
+          "Disconnecting from the internet permanently",
+          "Using only one security product"
+        ],
+        "correct_answer": 1,
+        "explanation": "No single control stops ransomware. Effective defense combines: prompt patching, MFA everywhere, email filtering, EDR/antivirus, network segmentation, least-privilege access, user awareness training, and regularly tested offline backups."
+      }
+    ]
+  },
+  "vpn_wifi": {
+    "title": "VPN & Wi-Fi Security Quiz",
+    "description": "Test your knowledge on safe Wi-Fi usage, VPNs, and network security",
+    "icon": "📡",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What does a VPN (Virtual Private Network) do?",
+        "options": [
+          "Makes your internet faster",
+          "Encrypts your internet traffic and routes it through a secure server",
+          "Blocks all advertisements",
+          "Increases storage space"
+        ],
+        "correct_answer": 1,
+        "explanation": "A VPN creates an encrypted tunnel between your device and a VPN server, hiding your traffic from local networks, ISPs, and eavesdroppers, and masking your real IP address."
+      },
+      {
+        "id": 2,
+        "question": "Why is public Wi-Fi risky?",
+        "options": [
+          "It's slower than home Wi-Fi",
+          "Attackers on the same network can intercept unencrypted traffic or set up fake hotspots",
+          "It uses too much battery",
+          "It costs money"
+        ],
+        "correct_answer": 1,
+        "explanation": "Public Wi-Fi risks include: traffic sniffing by others on the network, 'evil twin' rogue hotspots mimicking legitimate ones, man-in-the-middle attacks, and malicious captive portals."
+      },
+      {
+        "id": 3,
+        "question": "You're at a coffee shop and need to check your bank account. What's the SAFEST option?",
+        "options": [
+          "Connect to the free Wi-Fi directly",
+          "Use your phone's mobile data or a trusted VPN over Wi-Fi",
+          "Ask the barista for the password first",
+          "Connect to any open network named after the shop"
+        ],
+        "correct_answer": 1,
+        "explanation": "Mobile data (4G/5G) is encrypted end-to-end with your carrier. If you must use Wi-Fi, connect through a reputable VPN to encrypt all traffic, even on hostile networks."
+      },
+      {
+        "id": 4,
+        "question": "What is an 'evil twin' attack?",
+        "options": [
+          "A computer virus with a twin",
+          "A rogue Wi-Fi access point impersonating a legitimate network to steal data",
+          "Two viruses working together",
+          "A duplicate user account"
+        ],
+        "correct_answer": 1,
+        "explanation": "An evil twin is a fake Wi-Fi hotspot with a name similar to a trusted network (e.g., 'Starbucks_Free' vs 'Starbucks-WiFi'). Users who connect have their traffic monitored and credentials stolen."
+      },
+      {
+        "id": 5,
+        "question": "Does HTTPS alone protect you on public Wi-Fi?",
+        "options": [
+          "Yes, it's completely safe",
+          "HTTPS protects the page content, but metadata, DNS, and non-HTTPS apps may still leak. A VPN adds defense in depth",
+          "No, HTTPS does nothing",
+          "Only on specific websites"
+        ],
+        "correct_answer": 1,
+        "explanation": "HTTPS encrypts page content, but attackers can still see which domains you visit (via DNS/SNI), some apps don't use HTTPS, and downgrade attacks exist. A VPN encrypts everything."
+      },
+      {
+        "id": 6,
+        "question": "Which VPN protocol is generally considered most secure and modern?",
+        "options": [
+          "PPTP",
+          "WireGuard or OpenVPN",
+          "L2TP without IPsec",
+          "FTP"
+        ],
+        "correct_answer": 1,
+        "explanation": "WireGuard (modern, fast, audited) and OpenVPN (mature, well-vetted) are both considered strong. PPTP is obsolete and insecure; L2TP alone lacks encryption."
+      },
+      {
+        "id": 7,
+        "question": "A 'free VPN' service promises unlimited data with no signup. Is it safe?",
+        "options": [
+          "Yes, all VPNs are safe by definition",
+          "Be cautious - many free VPNs log, sell data, or inject ads/malware. The VPN sees all your traffic",
+          "Free VPNs are always better than paid",
+          "Only if it's from an app store"
+        ],
+        "correct_answer": 1,
+        "explanation": "A VPN reroutes all your traffic, so trust matters. Many free VPNs monetize by logging and selling browsing data, injecting ads, or even distributing malware. Choose audited, reputable, paid providers."
+      },
+      {
+        "id": 8,
+        "question": "What does WPA3 provide that WPA2 doesn't?",
+        "options": [
+          "Nothing, it's just a name change",
+          "Stronger encryption, forward secrecy, and protection against offline password cracking",
+          "Faster Wi-Fi speeds only",
+          "Free internet"
+        ],
+        "correct_answer": 1,
+        "explanation": "WPA3 uses Simultaneous Authentication of Equals (SAE) replacing WPA2's PSK handshake, providing forward secrecy and resistance to offline dictionary attacks. WEP and WPA (original) should never be used."
+      },
+      {
+        "id": 9,
+        "question": "You see a network called 'Free_Airport_WiFi' with no password. What should you do?",
+        "options": [
+          "Connect immediately - free internet!",
+          "Verify the official network name with airport staff/signage before connecting",
+          "Connect and start banking",
+          "Only use it for one hour"
+        ],
+        "correct_answer": 1,
+        "explanation": "Attackers set up fake hotspots in airports, cafes, and hotels. Always confirm the legitimate SSID from official signage or staff. Even then, use a VPN for sensitive activity."
+      },
+      {
+        "id": 10,
+        "question": "What is a 'kill switch' in a VPN?",
+        "options": [
+          "A way to end a call",
+          "A feature that blocks all internet traffic if the VPN connection drops",
+          "A button to shut down the computer",
+          "An emergency contact"
+        ],
+        "correct_answer": 1,
+        "explanation": "A VPN kill switch prevents accidental leaks: if the VPN tunnel fails, it cuts internet access instead of falling back to the unencrypted connection, ensuring your real IP is never exposed."
+      },
+      {
+        "id": 11,
+        "question": "Which home router setting is MOST important for security?",
+        "options": [
+          "Making the Wi-Fi name funny",
+          "Changing default admin credentials, using WPA3/WPA2, strong passphrase, and keeping firmware updated",
+          "Turning off the firewall",
+          "Hiding the SSID only"
+        ],
+        "correct_answer": 1,
+        "explanation": "Critical steps: change the default admin username/password, enable WPA3 (or WPA2-AES), use a long unique passphrase, update firmware regularly, disable WPS and remote admin, segment IoT devices."
+      },
+      {
+        "id": 12,
+        "question": "Does a VPN make you completely anonymous online?",
+        "options": [
+          "Yes, totally anonymous",
+          "No - it hides your IP from websites, but cookies, browser fingerprinting, and the VPN provider itself can still identify you",
+          "Only if you pay extra",
+          "Only on mobile devices"
+        ],
+        "correct_answer": 1,
+        "explanation": "VPNs hide your IP from sites and your ISP, but don't stop cookies, logins, browser fingerprints, malware, or the VPN provider's own logs. True anonymity needs tools like Tor plus strict opsec."
+      },
+      {
+        "id": 13,
+        "question": "What should you do on a public network before sensitive activities?",
+        "options": [
+          "Nothing, it's fine",
+          "Verify the SSID, connect via a trusted VPN, confirm HTTPS in the browser, and disable file/printer sharing",
+          "Just turn off the screen",
+          "Increase screen brightness"
+        ],
+        "correct_answer": 1,
+        "explanation": "Best practices: verify legitimate SSID, enable a VPN, ensure HTTPS, disable network sharing/AirDrop, forget the network when done, and watch for 'captive portal' pages asking for credentials."
+      },
+      {
+        "id": 14,
+        "question": "What risk is unique to hotel and airport Wi-Fi portals?",
+        "options": [
+          "They only work at night",
+          "Captive portals can be spoofed to harvest credentials or push fake 'updates' that install malware",
+          "They require payment in cash",
+          "They're always slower"
+        ],
+        "correct_answer": 1,
+        "explanation": "Malicious captive portals mimic legitimate ones to steal room numbers, payment info, or push fake Flash/browser 'updates' that are actually malware. Be skeptical of any software prompt when connecting."
+      },
+      {
+        "id": 15,
+        "question": "What's the BEST combined strategy for safe Wi-Fi usage?",
+        "options": [
+          "Only use Wi-Fi at home",
+          "Use trusted networks when possible, run a reputable VPN on untrusted networks, keep devices patched, and prefer HTTPS/mobile data for sensitive tasks",
+          "Never use Wi-Fi again",
+          "Only use 5G"
+        ],
+        "correct_answer": 1,
+        "explanation": "Layered approach: prefer known/trusted networks, use a reputable VPN on public Wi-Fi, keep OS and apps patched, enable firewall, disable auto-connect to open networks, use HTTPS, and use mobile data for high-value transactions."
+      }
+    ]
+  },
+  "data_privacy": {
+    "title": "Data Privacy & Protection Quiz",
+    "description": "Test your understanding of personal data protection, privacy rights, and safe data handling",
+    "icon": "🛡️",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What does 'personal data' typically include under privacy laws like GDPR?",
+        "options": [
+          "Only your name",
+          "Any information that can identify a person - name, email, IP address, location, biometrics, etc.",
+          "Only government-issued IDs",
+          "Only financial data"
+        ],
+        "correct_answer": 1,
+        "explanation": "Personal data is broadly defined: names, emails, phone numbers, IP addresses, device IDs, location data, biometrics, cookies, and any other info that can identify a person directly or indirectly."
+      },
+      {
+        "id": 2,
+        "question": "What is the principle of 'data minimization'?",
+        "options": [
+          "Compressing files to save space",
+          "Collecting and retaining only the personal data strictly needed for a specific purpose",
+          "Deleting all data immediately",
+          "Using small fonts"
+        ],
+        "correct_answer": 1,
+        "explanation": "Data minimization (a core GDPR principle) says: don't collect more data than you need, don't keep it longer than necessary, and don't use it for unrelated purposes. Less data = less risk."
+      },
+      {
+        "id": 3,
+        "question": "An app asks for access to your contacts, camera, microphone, and location even though it's just a calculator. What should you do?",
+        "options": [
+          "Grant all permissions to be safe",
+          "Deny unnecessary permissions - this is a red flag for data harvesting",
+          "Uninstall and reinstall",
+          "Only grant camera access"
+        ],
+        "correct_answer": 1,
+        "explanation": "Excessive permissions for the app's function suggest data harvesting or potential malware. Grant only permissions that match the app's clear purpose, and review app permissions periodically."
+      },
+      {
+        "id": 4,
+        "question": "What is 'the right to be forgotten'?",
+        "options": [
+          "The right to ignore emails",
+          "The right to request deletion of your personal data from a company's systems",
+          "The right to forget your password",
+          "An anti-backup law"
+        ],
+        "correct_answer": 1,
+        "explanation": "Under GDPR Article 17 and similar laws, individuals can request deletion of their personal data when it's no longer needed, consent is withdrawn, or processing is unlawful, with some exceptions."
+      },
+      {
+        "id": 5,
+        "question": "What is the safest way to dispose of an old hard drive with personal data?",
+        "options": [
+          "Throw it in the trash",
+          "Securely wipe with multi-pass overwriting, or physically destroy it",
+          "Just delete the files",
+          "Format it once"
+        ],
+        "correct_answer": 1,
+        "explanation": "Deleting or quick-formatting leaves data recoverable. Use full-disk secure-erase tools (DBAN, manufacturer utilities, ATA Secure Erase for SSDs) or physically destroy the drive (shred, drill, degauss)."
+      },
+      {
+        "id": 6,
+        "question": "Which of these is a core privacy right under GDPR?",
+        "options": [
+          "Right to free internet",
+          "Right to access, rectify, erase, and port your personal data",
+          "Right to unlimited email accounts",
+          "Right to reject all cookies only"
+        ],
+        "correct_answer": 1,
+        "explanation": "GDPR rights include: access (know what's held), rectification (correct errors), erasure, restriction of processing, data portability, objection, and rights related to automated decision-making."
+      },
+      {
+        "id": 7,
+        "question": "A website uses a 'free quiz' to collect your name, email, and Facebook data. What privacy risk exists?",
+        "options": [
+          "No risk - quizzes are harmless",
+          "Your data may be sold, used for profiling, targeted ads, or credential-stuffing attacks",
+          "Only the website owner can see it",
+          "It improves your credit score"
+        ],
+        "correct_answer": 1,
+        "explanation": "'Free' quizzes are classic data-harvesting schemes. Collected data gets sold to data brokers, used for advertising, fraud, or combined with breaches for account takeover. Be skeptical of any free service requesting personal info."
+      },
+      {
+        "id": 8,
+        "question": "What's the difference between anonymization and pseudonymization?",
+        "options": [
+          "They're identical",
+          "Anonymization permanently removes identification; pseudonymization replaces identifiers with reversible tokens",
+          "Anonymization is illegal",
+          "Pseudonymization uses fake names only"
+        ],
+        "correct_answer": 1,
+        "explanation": "Pseudonymization (tokens/hashes with a key) is reversible and still treated as personal data under GDPR. True anonymization is irreversible and removes data from GDPR scope - but is hard to achieve."
+      },
+      {
+        "id": 9,
+        "question": "Your employer asks you to install 'monitoring software' on your personal phone. What should you consider?",
+        "options": [
+          "Always say yes - employers have full rights",
+          "Review policies, jurisdiction, and what data it collects - personal privacy has legal protections",
+          "Say no and quit immediately",
+          "Install it, then uninstall later"
+        ],
+        "correct_answer": 1,
+        "explanation": "Employer monitoring of personal devices raises serious privacy questions. Ask what's collected, legal basis, retention, and whether a company-owned device is an alternative. Know your local labor/privacy laws."
+      },
+      {
+        "id": 10,
+        "question": "What is a 'data breach' in privacy terms?",
+        "options": [
+          "When data is cut into pieces",
+          "Accidental or unlawful destruction, loss, alteration, or unauthorized disclosure of personal data",
+          "A planned data migration",
+          "Updating data regularly"
+        ],
+        "correct_answer": 1,
+        "explanation": "A personal-data breach covers unauthorized access, disclosure, loss, or destruction. GDPR requires notification to regulators within 72 hours if there's a risk to individuals, and to affected individuals for high-risk breaches."
+      },
+      {
+        "id": 11,
+        "question": "Which practice BEST protects your privacy when browsing?",
+        "options": [
+          "Using only one browser forever",
+          "Private/incognito mode + tracker blocker + limiting cookies + using privacy-focused search",
+          "Sharing your real name on every site",
+          "Disabling your firewall"
+        ],
+        "correct_answer": 1,
+        "explanation": "Layered browsing privacy: use uBlock Origin/tracker blockers, restrict third-party cookies, use privacy-focused browsers (Firefox/Brave), privacy search engines (DuckDuckGo), and compartmentalize accounts."
+      },
+      {
+        "id": 12,
+        "question": "What information should you AVOID posting publicly on social media?",
+        "options": [
+          "Birthday, full address, travel plans, kids' school, ID photos, and sensitive answers to security questions",
+          "Nothing - share everything",
+          "Only photos of food",
+          "Only your opinions"
+        ],
+        "correct_answer": 0,
+        "explanation": "Oversharing fuels social engineering, physical burglary, identity theft, and credential-reset attacks. Treat public posts as permanently public and be mindful of metadata in photos (EXIF/GPS)."
+      },
+      {
+        "id": 13,
+        "question": "Why is reading a website's Privacy Policy important?",
+        "options": [
+          "It's not important",
+          "It tells you what data is collected, how it's used, shared, and your rights - basis for informed consent",
+          "To practice speed reading",
+          "It's legally forbidden not to read them"
+        ],
+        "correct_answer": 1,
+        "explanation": "Privacy policies disclose collection, purposes, third-party sharing, retention, and your rights. Tools like 'Terms of Service; Didn't Read' (tosdr.org) summarize and grade policies if reading them all is impractical."
+      },
+      {
+        "id": 14,
+        "question": "What is 'data portability'?",
+        "options": [
+          "Carrying a laptop around",
+          "The right to receive your personal data in a usable format and transfer it to another service",
+          "A type of USB cable",
+          "Copying data to a friend"
+        ],
+        "correct_answer": 1,
+        "explanation": "Under GDPR Article 20, individuals can receive their personal data in a structured, commonly used, machine-readable format and have it transmitted to another controller, enabling easier service switching."
+      },
+      {
+        "id": 15,
+        "question": "What is the BEST way to protect your personal data online overall?",
+        "options": [
+          "Hope companies protect it for you",
+          "Combine: minimize what you share, use strong unique passwords + MFA, keep software updated, review permissions, use encryption, and know your rights",
+          "Only use old technology",
+          "Never use the internet"
+        ],
+        "correct_answer": 1,
+        "explanation": "Privacy is layered: share less (minimization), secure accounts (unique passwords + MFA + password manager), keep systems patched, review app/site permissions regularly, use encryption (HTTPS, disk, messaging), and exercise your legal rights."
+      }
+    ]
+  },
+  "mobile_security": {
+    "title": "Mobile Device Security Quiz",
+    "description": "Test your knowledge on securing smartphones and tablets against modern threats",
+    "icon": "📱",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the FIRST line of defense for your smartphone?",
+        "options": [
+          "Putting it in a case",
+          "A strong screen lock (PIN/passcode/biometric) with auto-lock enabled",
+          "A screen protector",
+          "Always keeping it on silent"
+        ],
+        "correct_answer": 1,
+        "explanation": "A strong screen lock is essential - it prevents casual theft-based access, protects data at rest (via device encryption tied to the lock), and is required for many payment and authentication features."
+      },
+      {
+        "id": 2,
+        "question": "You find an app in a third-party store offering a 'premium Instagram mod' for free. Should you install it?",
+        "options": [
+          "Yes, free premium features!",
+          "No - unofficial apps frequently contain malware, spyware, or steal credentials",
+          "Only if your friend recommends it",
+          "Only install on older phones"
+        ],
+        "correct_answer": 1,
+        "explanation": "Third-party/modded apps commonly inject adware, spyware, banking trojans, or credential-stealers. Stick to official app stores, and even there, check developer reputation, reviews, and permissions."
+      },
+      {
+        "id": 3,
+        "question": "An app requests permissions that don't match its function. What should you do?",
+        "options": [
+          "Always grant all permissions",
+          "Deny them - excessive permissions are a major red flag",
+          "Grant temporarily then forget",
+          "Uninstall your OS"
+        ],
+        "correct_answer": 1,
+        "explanation": "Ask: 'Does this app genuinely need this permission to work?' A flashlight app needing contacts/location/microphone is a red flag. Use granular permissions (Android 12+/iOS) and review app permissions regularly."
+      },
+      {
+        "id": 4,
+        "question": "Why are OS and app updates so important for mobile security?",
+        "options": [
+          "They look prettier",
+          "They patch security vulnerabilities actively exploited by attackers",
+          "They use more battery",
+          "They're optional"
+        ],
+        "correct_answer": 1,
+        "explanation": "Security updates fix vulnerabilities that malware, spyware (like Pegasus), and attackers actively exploit. Delayed patching is a top cause of mobile compromise. Enable automatic updates."
+      },
+      {
+        "id": 5,
+        "question": "What is 'smishing'?",
+        "options": [
+          "A type of fishing sport",
+          "Phishing attacks delivered via SMS text messages",
+          "Smiling while phishing",
+          "A legitimate marketing method"
+        ],
+        "correct_answer": 1,
+        "explanation": "Smishing uses SMS or messaging apps to impersonate banks, delivery services, or government agencies, with malicious links or fake callbacks. Never click links from unknown senders; verify through official channels."
+      },
+      {
+        "id": 6,
+        "question": "Is it safe to charge your phone at any public USB port?",
+        "options": [
+          "Yes, it's just power",
+          "No - 'juice jacking' attacks can inject malware or steal data via USB. Use your own adapter or a USB 'data blocker'",
+          "Only charge at airports",
+          "Only if the cable is blue"
+        ],
+        "correct_answer": 1,
+        "explanation": "Public USB ports (airports, cafes, hotels) can be compromised to deliver malware or extract data (juice jacking). Use your own power adapter into an AC outlet, carry a portable battery, or use USB data-blocker cables."
+      },
+      {
+        "id": 7,
+        "question": "What does 'jailbreaking' or 'rooting' a phone do to security?",
+        "options": [
+          "Improves security",
+          "Weakens it by disabling built-in protections and allowing unsigned code/apps",
+          "Has no effect",
+          "Only affects battery life"
+        ],
+        "correct_answer": 1,
+        "explanation": "Jailbreaking (iOS) / rooting (Android) removes OS sandboxing and signature checks, enabling privileged malware, disabling automatic security updates, and often voiding warranty. Avoid it for devices you care about."
+      },
+      {
+        "id": 8,
+        "question": "Should you enable 'Find My Device' / 'Find My iPhone'?",
+        "options": [
+          "No, it's a privacy issue",
+          "Yes - it enables remote lock, locate, and wipe if the device is lost or stolen",
+          "Only for cheap phones",
+          "Only if the phone is new"
+        ],
+        "correct_answer": 1,
+        "explanation": "Enable device-finding features plus a strong lock and activation lock. If lost/stolen, you can remotely lock or wipe the device, preventing data exposure. These features are tied to your Apple/Google account."
+      },
+      {
+        "id": 9,
+        "question": "Your phone suddenly drains battery fast, overheats, and uses lots of data. What might it indicate?",
+        "options": [
+          "Normal operation",
+          "Possible malware/spyware infection or a compromised account",
+          "Just cold weather",
+          "Time to buy a new phone"
+        ],
+        "correct_answer": 1,
+        "explanation": "Signs of mobile malware include: unexplained battery drain, overheating, data spikes, new unknown apps, pop-ups, and slow performance. Check installed apps, review permissions, run reputable mobile security tools, and consider factory reset if needed."
+      },
+      {
+        "id": 10,
+        "question": "What is SIM swapping?",
+        "options": [
+          "Changing phone plans",
+          "Attackers convincing your carrier to transfer your number to their SIM, hijacking SMS-based 2FA",
+          "Switching between two SIMs in your phone",
+          "Swapping phones with a friend"
+        ],
+        "correct_answer": 1,
+        "explanation": "In SIM swap attacks, criminals use social engineering or insider help to port your number, intercepting SMS codes used for bank/crypto/email 2FA. Defense: carrier PIN/port-freeze, prefer authenticator apps or hardware keys over SMS 2FA."
+      },
+      {
+        "id": 11,
+        "question": "What's the safest 2FA method for a mobile-centric life?",
+        "options": [
+          "SMS codes only",
+          "Authenticator apps or hardware security keys, backed up and protected by biometrics",
+          "Email codes",
+          "No 2FA at all"
+        ],
+        "correct_answer": 1,
+        "explanation": "Authenticator apps (TOTP) or FIDO2/passkey hardware keys are much stronger than SMS (which is vulnerable to SIM swapping). On phones, use device-bound passkeys where supported for phishing-resistant auth."
+      },
+      {
+        "id": 12,
+        "question": "You're about to sell or trade your old phone. What should you do FIRST?",
+        "options": [
+          "Just wipe the apps you used",
+          "Sign out of all accounts, then perform a full factory reset with encryption enabled",
+          "Delete photos only",
+          "Nothing - the buyer handles it"
+        ],
+        "correct_answer": 1,
+        "explanation": "Before selling: remove SIM/SD cards, sign out of all accounts (iCloud/Google/banks), disable Find My and activation lock, then factory reset. Ensure device is encrypted (default on modern phones) so residual data is unreadable."
+      },
+      {
+        "id": 13,
+        "question": "Are biometrics (fingerprint/face) more secure than a strong passcode?",
+        "options": [
+          "Biometrics alone are always better",
+          "Each has trade-offs: biometrics are convenient, but strong passcodes are better against coercion and some forensic tools",
+          "Passcodes are always worse",
+          "They're identical in every way"
+        ],
+        "correct_answer": 1,
+        "explanation": "Biometrics are convenient and hard to shoulder-surf, but in many jurisdictions they have weaker legal protection than a passcode, and can sometimes be bypassed. Use biometrics for convenience + a long alphanumeric passcode as backup."
+      },
+      {
+        "id": 14,
+        "question": "What about public Wi-Fi on your phone?",
+        "options": [
+          "Always safer than laptops",
+          "Same risks as any device - prefer mobile data for sensitive tasks, or use a trusted VPN",
+          "Phones are immune",
+          "Only use at home"
+        ],
+        "correct_answer": 1,
+        "explanation": "Phones face the same sniffing, MITM, and evil-twin risks on public Wi-Fi. Disable auto-connect to open networks, turn off Bluetooth/AirDrop when not needed, use a VPN, and prefer mobile data for banking and sensitive logins."
+      },
+      {
+        "id": 15,
+        "question": "What is the BEST overall mobile security strategy?",
+        "options": [
+          "Just don't install any apps",
+          "Strong lock + auto-updates + official stores + minimal permissions + trusted 2FA + backups + avoiding jailbreaking",
+          "Buy a new phone every year",
+          "Hope nothing bad happens"
+        ],
+        "correct_answer": 1,
+        "explanation": "Defense in depth for mobile: strong lock with biometrics + long passcode, auto-update OS/apps, official stores only, review and minimize permissions, enable Find My, use authenticator/passkey 2FA, encrypted backups, and avoid rooting/jailbreaking."
+      }
+    ]
   }
 }
