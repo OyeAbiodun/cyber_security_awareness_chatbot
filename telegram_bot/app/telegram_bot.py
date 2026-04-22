@@ -1,3 +1,4 @@
+from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQueryHandler, filters
 from app.config import config
 from app.handlers.start_handler import start_handler
@@ -33,6 +34,8 @@ def setup_bot() -> Application:
 
 def run_bot():
     """Run the bot"""
+    from telegram import Update
+    
     logger.info("Starting CyberWise Telegram Bot...")
     
     application = setup_bot()
