@@ -86,18 +86,21 @@ async def send_question(query, telegram_id: int):
     # Get quiz info
     info = quiz_service.get_topic_info(topic)
     
-    # Format question
+    # Format question - include full options in message body so they aren't truncated
     question_text = f"*{info['title']}*\n\n"
     question_text += f"*Question {question_id}/{state['total_questions']}*\n\n"
     question_text += f"{question['question']}\n\n"
-    question_text += "*Choose your answer:*"
-    
-    # Create option buttons
-    keyboard = []
     for idx, option in enumerate(question['options']):
-        label = f"{chr(65 + idx)}. {option[:50]}{'...' if len(option) > 50 else ''}"
+        question_text += f"*{chr(65 + idx)}.* {option}\n\n"
+    question_text += "_Tap your answer below:_"
+
+    # Create compact letter-only buttons (Telegram truncates long button labels)
+    keyboard = []
+    row = []
+    for idx, _ in enumerate(question['options']):
         callback_data = f"answer_{telegram_id}_{question_id}_{idx}"
-        keyboard.append([InlineKeyboardButton(label, callback_data=callback_data)])
+        row.append(InlineKeyboardButton(chr(65 + idx), callback_data=callback_data))
+    keyboard.append(row)
     
     reply_markup = InlineKeyboardMarkup(keyboard)
     
