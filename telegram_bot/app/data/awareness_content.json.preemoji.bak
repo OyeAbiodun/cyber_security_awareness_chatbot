@@ -1,0 +1,280 @@
+{
+  "greet": {
+    "response": "Welcome to CyberWise! 👋 I'm your cybersecurity awareness companion. I can help you learn about phishing, password security, safe downloads, and social engineering.",
+    "tips": [
+      "Ask me about any cybersecurity topic",
+      "Take interactive quizzes to test your knowledge",
+      "Track your learning progress",
+      "Get real-world security tips"
+    ],
+    "quiz_prompt": "Type /quiz to test your cybersecurity knowledge!"
+  },
+  "phishing": {
+    "response": "🎣 **Phishing Awareness - Complete Guide**\n\n**What is Phishing?**\nPhishing is a cyber attack where criminals impersonate trusted organizations to steal sensitive information like passwords, credit card numbers, or personal data through deceptive emails, messages, or websites.\n\n**Types of Phishing:**\n• Email Phishing - Mass emails pretending to be from banks/companies\n• Spear Phishing - Targeted attacks on specific individuals\n• Whaling - Attacks targeting high-profile executives\n• Clone Phishing - Copying legitimate emails with malicious links\n• Vishing - Phone-based phishing (voice phishing)\n• Smishing - SMS/text message phishing",
+    "tips": [
+      "Check sender email address carefully (domain after @)",
+      "Hover over links to preview URL before clicking",
+      "Look for urgent/threatening language",
+      "Verify with sender through separate channel",
+      "Never share passwords via email",
+      "Be suspicious of unexpected attachments",
+      "Check for grammar and spelling errors",
+      "Legitimate companies never ask for passwords via email"
+    ],
+    "red_flags": [
+      "Suspicious sender email (check domain!)",
+      "Urgent language (Act now!, Account suspended!)",
+      "Generic greetings (Dear Customer)",
+      "Spelling and grammar errors",
+      "Requests for personal/financial information",
+      "Suspicious links (hover to preview)",
+      "Unexpected attachments",
+      "Too-good-to-be-true offers",
+      "Mismatched URLs (paypa1.com vs paypal.com)"
+    ],
+    "quiz_prompt": "Want to test your phishing detection skills? Type /quiz and select Phishing Awareness!"
+  },
+  "password": {
+    "response": "🔐 **Password Security - Complete Guide**\n\n**Why Password Security Matters:**\nPasswords are the keys to your digital life. 81% of data breaches involve weak or stolen passwords.\n\n**Strong Password Requirements:**\n• Minimum 12-16 characters (longer is better)\n• Mix of uppercase and lowercase letters\n• Include numbers and special characters\n• Avoid keyboard patterns (qwerty, asdfgh)\n• Never use personal information (birthdays, names)\n• Unique password for each account\n\n**Password Creation Methods:**\n1. Passphrase: I drink 3 cups of coffee every morning at 7am → 1Drink3Cups@Coffee@7AM!\n2. First Letters: My daughter Sarah was born in June 2010 → Md$WbiJ2010!\n3. Random Generation: Use password manager (xK9#mL2$vN8@qR5)",
+    "tips": [
+      "Use 12+ character passwords minimum",
+      "Every account gets unique password",
+      "Enable 2FA on all important accounts",
+      "Use a password manager (1Password, Bitwarden)",
+      "Never share passwords with anyone",
+      "Change password if you suspect compromise",
+      "Don't write passwords on sticky notes",
+      "Use biometrics when available"
+    ],
+    "password_managers": [
+      "1Password - Best overall ($2.99/month)",
+      "Bitwarden - Open source, free tier available",
+      "LastPass - User-friendly interface",
+      "Dashlane - Dark web monitoring included"
+    ],
+    "quiz_prompt": "Test your password security knowledge! Type /quiz and choose Password Security."
+  },
+  "downloads": {
+    "response": "📥 **Safe File Download Practices**\n\n**Why Download Safety Matters:**\nMalicious downloads are a primary malware infection vector. One careless download can compromise your entire system.\n\n**The 5 Golden Rules:**\n1. Source Verification - Download only from official websites\n2. URL Verification - Check domain spelling carefully\n3. File Extension Awareness - Beware of .exe, double extensions\n4. File Size Reality Checks - Videos aren't 2MB, software isn't 50KB\n5. Antivirus Scanning - Scan everything before opening",
+    "tips": [
+      "Always download from official sources",
+      "Verify URL spelling (microsoft.com not micr0soft.com)",
+      "Scan all downloads with antivirus",
+      "Beware of double extensions (.pdf.exe)",
+      "Check file size makes sense",
+      "Enable 'show file extensions' in Windows",
+      "Never download from pop-up ads",
+      "Research unknown software before installing"
+    ],
+    "dangerous_extensions": [
+      ".exe - Executable files (most common malware)",
+      ".bat, .cmd - Batch files",
+      ".scr - Screen savers (often malware)",
+      ".vbs, .js - Scripts",
+      ".pdf.exe - Double extensions (disguised malware)",
+      ".msi - Installers",
+      ".jar - Java archives"
+    ],
+    "quiz_prompt": "Ready to test your download safety knowledge? Type /quiz!"
+  },
+  "social_engineering": {
+    "response": "🎭 **Social Engineering Defense**\n\n**What is Social Engineering?**\nPsychological manipulation of people into performing actions or divulging confidential information. It exploits human nature rather than technical vulnerabilities.\n\n**10 Attack Types:**\n1. Phishing - Fraudulent emails\n2. Vishing - Voice/phone scams\n3. Smishing - SMS text scams\n4. Pretexting - Fabricated scenarios\n5. Baiting - Enticing offers (free USB, downloads)\n6. Quid Pro Quo - Service for information\n7. Tailgating - Following into secure areas\n8. Shoulder Surfing - Observing screens/keyboards\n9. Impersonation - Posing as authority\n10. BEC - Business Email Compromise",
+    "tips": [
+      "Verify identity through official channels",
+      "Never share passwords (IT never asks!)",
+      "Question unexpected requests",
+      "Trust your instincts",
+      "Report suspicious activity",
+      "Don't hold doors for strangers",
+      "Shield PIN pads when entering codes",
+      "Limit public information on social media"
+    ],
+    "red_flags": [
+      "Requests for passwords/sensitive info",
+      "Urgency or pressure tactics",
+      "Unusual requests from authority",
+      "Unsolicited offers or prizes",
+      "Requests to bypass security",
+      "Unverified identities",
+      "Emotional manipulation",
+      "Requests for secrecy"
+    ],
+    "quiz_prompt": "Test your social engineering defense! Type /quiz."
+  },
+  "two_factor_auth": {
+    "response": "🔐 **Two-Factor Authentication (2FA)**\n\n**What It Is:**\nRequires two independent credentials:\n1. Something you KNOW (password)\n2. Something you HAVE (phone, security key)\n3. Something you ARE (fingerprint, face)\n\n**Security Levels (Best to Least):**\n🥇 Hardware Keys (YubiKey) - Most secure, immune to phishing\n🥈 Authenticator Apps (Google Auth) - Secure, works offline\n🥉 Push Notifications - Convenient but requires care\n⚠️ SMS Codes - Vulnerable to SIM swapping\n❌ Email Codes - Only as secure as email\n\n**Why 2FA Matters:**\n99.9% of attacks blocked by 2FA (Microsoft stat). Even if password is stolen, attacker can't access account.",
+    "tips": [
+      "Enable 2FA on all important accounts",
+      "Use authenticator apps over SMS",
+      "Save backup codes in safe place",
+      "Register multiple 2FA methods",
+      "Never share 2FA codes",
+      "Use hardware keys for critical accounts",
+      "Enable 2FA on email first (protects everything)",
+      "Test 2FA before traveling"
+    ],
+    "priority_accounts": [
+      "Email accounts (Gmail, Outlook)",
+      "Password manager",
+      "Banking & financial accounts",
+      "Cryptocurrency wallets",
+      "Work/corporate accounts",
+      "Social media platforms",
+      "Cloud storage (Google Drive, Dropbox)"
+    ],
+    "quiz_prompt": "Learn more about password security! Type /quiz and choose Password Security."
+  },
+  "malware": {
+    "response": "🦠 **Malware Types Guide**\n\n**12 Major Categories:**\n1. Virus - Attaches to files, spreads when opened\n2. Worm - Self-replicating, spreads automatically\n3. Trojan - Disguises as legitimate software\n4. Ransomware - Encrypts files, demands payment\n5. Spyware - Secretly monitors activity\n6. Adware - Unwanted advertisements\n7. Rootkit - Hides malware presence\n8. Keylogger - Records keystrokes\n9. Botnet - Network of infected computers\n10. Cryptojacker - Mines cryptocurrency\n11. Fileless - Runs in memory (hard to detect)\n12. Scareware - Fake security alerts",
+    "tips": [
+      "Keep antivirus updated daily",
+      "Don't open suspicious attachments",
+      "Keep all software patched",
+      "Use ad-blockers",
+      "Backup data regularly (3-2-1 rule)",
+      "Don't download pirated software",
+      "Enable real-time protection",
+      "Scan external drives before use"
+    ],
+    "infection_signs": [
+      "System running slow or crashing",
+      "Strange pop-ups or messages",
+      "Programs opening by themselves",
+      "Homepage/search engine changed",
+      "New toolbars you didn't install",
+      "Antivirus disabled",
+      "Unusual network activity",
+      "Files disappearing or encrypted"
+    ],
+    "quiz_prompt": "Test your malware knowledge! Type /quiz for Safe Downloads."
+  },
+  "ransomware": {
+    "response": "🚨 **Ransomware Protection**\n\n**What is Ransomware?**\nMalware that encrypts your files and demands payment for decryption key.\n\n**Famous Attacks:**\n• WannaCry (2017) - 200,000 victims globally\n• NotPetya (2017) - $10 billion damage\n• Colonial Pipeline (2021) - US fuel shortage\n\n**The 3-2-1 Backup Rule:**\n• 3 total copies of your data\n• 2 local backups on different devices\n• 1 off-site backup (cloud or physical)\n\n**Prevention is Key:**\nBackups are your best defense. If infected, you can restore without paying ransom.",
+    "tips": [
+      "Backup, backup, backup (3-2-1 rule)!",
+      "Keep software updated immediately",
+      "Use antivirus with ransomware protection",
+      "Don't open suspicious email attachments",
+      "Disable macros in Office documents",
+      "Use ad-blockers",
+      "Segment networks",
+      "Limit user permissions",
+      "Enable 'show file extensions'",
+      "Never pay the ransom (no guarantee)"
+    ],
+    "if_infected": [
+      "Disconnect from network immediately",
+      "Don't pay ransom",
+      "Report to law enforcement (FBI IC3)",
+      "Restore from backups",
+      "Scan and remove malware",
+      "Change all passwords",
+      "Learn from incident"
+    ],
+    "quiz_prompt": "Want to learn more about malware? Type /quiz!"
+  },
+  "vpn_wifi": {
+    "response": "🌐 **VPN & Wi-Fi Security**\n\n**What is a VPN?**\nCreates encrypted tunnel between your device and VPN server, hiding your activity and protecting data.\n\n**Public Wi-Fi Dangers:**\n• Man-in-the-middle attacks\n• Packet sniffing (stealing passwords)\n• Evil twin networks (fake hotspots)\n• Session hijacking\n• Malware distribution\n\n**When to Use VPN:**\n✓ Public Wi-Fi (coffee shops, airports, hotels)\n✓ Traveling internationally\n✓ Accessing sensitive data remotely\n✓ Privacy from ISP tracking",
+    "tips": [
+      "Always use VPN on public Wi-Fi",
+      "Verify network name with staff",
+      "Beware of similar network names",
+      "Use HTTPS websites only",
+      "Disable file sharing on public networks",
+      "Turn off AirDrop in public",
+      "Use paid, trusted VPN services",
+      "Avoid banking on public Wi-Fi even with VPN"
+    ],
+    "trusted_vpns": [
+      "NordVPN - Fast, secure",
+      "ExpressVPN - Best overall",
+      "ProtonVPN - Privacy-focused",
+      "Surfshark - Budget-friendly"
+    ],
+    "quiz_prompt": "Test your security knowledge! Type /quiz."
+  },
+  "help": {
+    "response": "🛡️ **CyberWise Commands & Topics**\n\nI can help you learn about cybersecurity through interactive conversations and quizzes!",
+    "commands": [
+      "/start - Welcome message & registration",
+      "/help - Show this help message",
+      "/quiz - Take interactive security quizzes",
+      "/progress - View your learning progress and scores"
+    ],
+    "topics": [
+      "Phishing and email security",
+      "Password best practices & 2FA",
+      "Safe file downloads",
+      "Social engineering tactics",
+      "Malware types & protection",
+      "Ransomware defense",
+      "VPN & Wi-Fi security"
+    ],
+    "example_questions": [
+      "Tell me about phishing",
+      "How do I create strong passwords?",
+      "What is two factor authentication?",
+      "How can I download files safely?",
+      "What is social engineering?",
+      "Explain different types of malware"
+    ],
+    "quiz_prompt": "Ready to test your knowledge? Type /quiz!"
+  },
+  "goodbye": {
+    "response": "Stay safe online! 🛡️ Remember what you've learned and apply it daily.",
+    "tips": [
+      "Keep software updated",
+      "Use strong, unique passwords",
+      "Enable 2FA everywhere",
+      "Think before you click",
+      "Verify before you trust"
+    ],
+    "quiz_prompt": "Come back anytime to refresh your cybersecurity knowledge!"
+  },
+  "data_privacy": {
+    "response": "🛡️ *Data Privacy & Protection*\n\nPersonal data is any information that identifies you — name, email, phone, IP, location, biometrics, device IDs, and more. Modern privacy laws (GDPR, CCPA, etc.) give you rights over how this data is collected, used, shared, and stored.\n\n*Key principles:*\n• *Data minimization* — share only what's necessary\n• *Purpose limitation* — data used only for stated reasons\n• *Right to access & erase* — request what's held; demand deletion\n• *Transparency* — you deserve clear privacy policies\n• *Accountability* — companies must protect your data",
+    "tips": [
+      "✅ Read privacy policies (or use tosdr.org summaries)",
+      "✅ Audit app permissions monthly — revoke what isn't needed",
+      "✅ Use throwaway/alias emails for low-trust signups",
+      "✅ Disable tracking/ad-personalization where possible",
+      "✅ Opt out of data broker sites (e.g., Spokeo, Whitepages)",
+      "✅ Encrypt sensitive files and backups",
+      "✅ Clear cookies and use tracker-blocking browsers",
+      "✅ Know your rights under GDPR / local privacy laws",
+      "✅ Exercise the 'right to be forgotten' when leaving services",
+      "✅ Be cautious of 'free' quizzes/games that harvest personal data"
+    ],
+    "common_mistakes": [
+      "❌ Oversharing personal info on social media (birthdays, addresses, travel plans)",
+      "❌ Accepting all cookies / permissions by default",
+      "❌ Using the same email and phone number for everything",
+      "❌ Posting photos with geo-tags or sensitive backgrounds",
+      "❌ Ignoring data breach notifications"
+    ],
+    "quiz_prompt": "Ready to test your privacy knowledge? Type /quiz and choose Data Privacy & Protection."
+  },
+  "mobile_security": {
+    "response": "📱 *Mobile Device Security*\n\nYour phone carries your identity, finances, photos, contacts, and accounts — making it a prime target. Mobile-specific threats include malicious apps, smishing (SMS phishing), SIM-swap attacks, juice-jacking from public USB, spyware, and theft.\n\n*The essentials:*\n• Strong lock + biometrics\n• Automatic OS/app updates\n• Official app stores only\n• Minimal app permissions\n• Authenticator app / passkeys instead of SMS 2FA\n• Encrypted cloud backups\n• Find My Device / Find My iPhone enabled",
+    "tips": [
+      "✅ Use a long alphanumeric passcode + biometrics",
+      "✅ Enable auto-updates for OS and apps",
+      "✅ Install apps only from Google Play / App Store",
+      "✅ Review app permissions regularly — deny anything excessive",
+      "✅ Prefer authenticator apps or passkeys over SMS 2FA",
+      "✅ Set a carrier SIM-PIN / port-freeze to stop SIM swapping",
+      "✅ Avoid jailbreaking/rooting — it disables security",
+      "✅ Don't plug into unknown USB ports — use your own adapter",
+      "✅ Turn off Bluetooth/Wi-Fi/AirDrop when not in use",
+      "✅ Before selling a phone: sign out of accounts → factory reset"
+    ],
+    "common_mistakes": [
+      "❌ Installing APKs or 'modded' apps from random websites",
+      "❌ Granting apps contacts/location/camera permissions without thought",
+      "❌ Using 'free' public USB charging stations",
+      "❌ Relying only on SMS codes for 2FA on valuable accounts",
+      "❌ Ignoring OS updates for months"
+    ],
+    "quiz_prompt": "Ready to test your mobile security knowledge? Type /quiz and choose Mobile Device Security."
+  }
+}

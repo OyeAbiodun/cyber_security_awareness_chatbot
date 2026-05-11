@@ -1,6 +1,7 @@
 from sqlalchemy.orm import Session
 from datetime import datetime, timezone
 from app.database.models import User, QuizAttempt, LearningProgress, Message, ChatSession
+from app.services.quiz_service import quiz_service
 from typing import Dict, Optional
 import logging
 
@@ -106,7 +107,7 @@ class ProgressService:
             'total_quizzes': total_quizzes,
             'average_score': round(avg_score, 1),
             'completed_topics': completed_topics,
-            'total_topics': 4
+            'total_topics': len(quiz_service.get_all_topics())
         }
     
     def get_quiz_history(self, db: Session, user_id: int, limit: int = 5) -> list:
@@ -128,24 +129,24 @@ class ProgressService:
     
     def format_progress_message(self, stats: Dict, quiz_history: list) -> str:
         """Format progress message for display"""
-        msg = "📊 *Your Learning Progress*\n\n"
+        msg = "*Your Learning Progress*\n\n"
         msg += "*Statistics:*\n"
-        msg += f"💬 Messages: {stats['total_messages']}\n"
-        msg += f"🏆 Quizzes Completed: {stats['total_quizzes']}\n"
-        msg += f"📚 Topics Explored: {stats['completed_topics']}/{stats['total_topics']}\n"
+        msg += f"- Messages: {stats['total_messages']}\n"
+        msg += f"- Quizzes Completed: {stats['total_quizzes']}\n"
+        msg += f"- Topics Explored: {stats['completed_topics']}/{stats['total_topics']}\n"
         
         if stats['total_quizzes'] > 0:
-            msg += f"⭐ Average Score: {stats['average_score']}%\n"
+            msg += f"- Average Score: {stats['average_score']}%\n"
         
         if quiz_history:
             msg += "\n*Recent Quiz Results:*\n"
             for attempt in quiz_history[:3]:
                 topic_name = attempt['topic'].replace('_', ' ').title()
-                msg += f"• {topic_name}: {attempt['score']}/{attempt['total']} ({attempt['percentage']}%)\n"
+                msg += f"- {topic_name}: {attempt['score']}/{attempt['total']} ({attempt['percentage']}%)\n"
         else:
-            msg += "\n🎯 Take your first quiz with /quiz\n"
+            msg += "\nTake your first quiz with /quiz\n"
         
-        msg += "\n💪 Keep learning and stay secure!"
+        msg += "\nKeep learning and stay secure."
         
         return msg
 

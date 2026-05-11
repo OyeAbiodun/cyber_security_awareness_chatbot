@@ -14,12 +14,11 @@ def _build_topics_block() -> str:
     lines = []
     for topic in quiz_service.get_all_topics():
         info = quiz_service.get_topic_info(topic)
-        icon = info.get("icon", "•")
         # strip the trailing " Quiz" so the welcome reads like a topic name
         title = info.get("title", topic.replace("_", " ").title())
         if title.endswith(" Quiz"):
             title = title[:-5]
-        lines.append(f"{icon} {title}")
+        lines.append(f"- {title}")
     return "\n".join(lines)
 
 
@@ -39,11 +38,11 @@ async def start_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
     topics_block = _build_topics_block()
     total_topics = len(quiz_service.get_all_topics())
 
-    welcome_text = f"""🛡️ *Welcome to CyberWise!*
+    welcome_text = f"""*Welcome to CyberWise*
 
-Hello {first_name}! I'm your cybersecurity awareness companion.
+Hello {first_name}. I'm your cybersecurity awareness assistant.
 
-*What I Can Help You With ({total_topics} Topics):*
+*Topics I can help you with ({total_topics}):*
 {topics_block}
 
 *Commands:*
@@ -51,13 +50,13 @@ Hello {first_name}! I'm your cybersecurity awareness companion.
 /progress - Check your learning progress
 /help - Show all commands
 
-*Or just chat with me!* Ask questions like:
-• "Tell me about phishing"
-• "How do I create strong passwords?"
-• "What is data privacy?"
-• "How do I secure my phone?"
+*Or just ask a question, for example:*
+- "Tell me about phishing"
+- "How do I create a strong password?"
+- "What is data privacy?"
+- "How do I secure my phone?"
 
-Let's boost your security awareness! 🚀"""
+Let's get started."""
 
     await update.message.reply_text(welcome_text, parse_mode='Markdown')
     logger.info(f"Start command from user {telegram_id}")

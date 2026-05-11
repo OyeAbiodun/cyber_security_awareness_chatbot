@@ -39,7 +39,7 @@ class QuizService:
             return {
                 'title': quiz.get('title', ''),
                 'description': quiz.get('description', ''),
-                'icon': quiz.get('icon', '📝'),
+                'icon': quiz.get('icon', ''),
                 'total_questions': len(quiz.get('questions', []))
             }
         return {}
@@ -112,22 +112,20 @@ class QuizService:
         """Get formatted quiz summary"""
         quiz = self.get_quiz(topic)
         percentage = (score / total * 100) if total > 0 else 0
-        
-        emoji = "🏆" if percentage >= 80 else "👍" if percentage >= 60 else "📚"
-        
-        summary = f"{emoji} *Quiz Complete!*\n\n"
+
+        summary = "*Quiz Complete*\n\n"
         summary += f"*{quiz.get('title', 'Quiz')}*\n\n"
         summary += f"*Final Score: {score}/{total} ({percentage:.0f}%)*\n\n"
-        
+
         if percentage >= 80:
-            summary += "Excellent work! You have a strong understanding of this topic. 🎉"
+            summary += "Excellent work. You have a strong understanding of this topic."
         elif percentage >= 60:
-            summary += "Good effort! Review the material and try again to improve. 💪"
+            summary += "Good effort. Review the material and try again to improve."
         else:
-            summary += "Keep learning! Review the content and retake the quiz. 📖"
-        
-        summary += "\n\nType /quiz to try another topic!"
-        
+            summary += "Keep learning. Review the content and retake the quiz."
+
+        summary += "\n\nType /quiz to try another topic."
+
         return summary
 
 # Global instance

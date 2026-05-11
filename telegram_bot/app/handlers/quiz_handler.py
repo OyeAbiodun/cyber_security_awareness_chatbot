@@ -17,8 +17,10 @@ async def quiz_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
     keyboard = []
     for topic in topics:
         info = quiz_service.get_topic_info(topic)
-        button_text = f"{info['icon']} {info['title']}"
-        keyboard.append([InlineKeyboardButton(button_text, callback_data=f"quiz_{topic}")])
+        title = info.get('title', topic)
+        if title.endswith(' Quiz'):
+            title = title[:-5]
+        keyboard.append([InlineKeyboardButton(title, callback_data=f"quiz_{topic}")])
     
     reply_markup = InlineKeyboardMarkup(keyboard)
     
@@ -130,9 +132,10 @@ async def handle_answer(query, telegram_id: int, data: str):
     if is_correct:
         state['score'] += 1
     
-    # Show explanation
-    emoji = "✅" if is_correct else "❌"
-    result_text = f"{emoji} *{'Correct!' if is_correct else 'Not quite right'}*\n\n"
+    # Show explanation (use ✓ / ✗ for clear, professional pass/fail feedback)
+    marker = "✓" if is_correct else "✗"
+    label = "Correct" if is_correct else "Not quite right"
+    result_text = f"{marker} *{label}*\n\n"
     result_text += f"*Explanation:*\n{result['explanation']}\n\n"
     result_text += f"*Your Score: {state['score']}/{state['total_questions']}*"
     
@@ -141,7 +144,7 @@ async def handle_answer(query, telegram_id: int, data: str):
     
     if state['current_question_id'] <= state['total_questions']:
         # More questions available
-        keyboard = [[InlineKeyboardButton("➡️ Next Question", callback_data=f"next_{telegram_id}")]]
+        keyboard = [[InlineKeyboardButton("Next Question", callback_data=f"next_{telegram_id}")]]
         reply_markup = InlineKeyboardMarkup(keyboard)
         await query.edit_message_text(result_text, reply_markup=reply_markup, parse_mode='Markdown')
     else:

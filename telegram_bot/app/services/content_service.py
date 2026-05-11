@@ -53,9 +53,9 @@ class ContentService:
         formatted = response_text
         
         if tips:
-            formatted += "\n\n💡 **Key Tips:**"
+            formatted += "\n\n*Key Tips:*"
             for tip in tips[:5]:  # Limit to 5 tips for Telegram
-                formatted += f"\n• {tip}"
+                formatted += f"\n- {tip}"
         
         if quiz_prompt:
             formatted += f"\n\n{quiz_prompt}"

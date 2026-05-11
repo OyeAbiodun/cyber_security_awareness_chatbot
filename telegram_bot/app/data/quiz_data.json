@@ -2,7 +2,7 @@
   "phishing": {
     "title": "Phishing Awareness Quiz",
     "description": "Test your ability to identify and avoid phishing attacks",
-    "icon": "🎣",
+    "icon": "",
     "questions": [
       {
         "id": 1,
@@ -189,7 +189,7 @@
   "password": {
     "title": "Password Security Quiz",
     "description": "Evaluate your knowledge of password best practices",
-    "icon": "🔐",
+    "icon": "",
     "questions": [
       {
         "id": 1,
@@ -376,7 +376,7 @@
   "downloads": {
     "title": "Safe Downloads Quiz",
     "description": "Test your understanding of safe file download practices",
-    "icon": "📥",
+    "icon": "",
     "questions": [
       {
         "id": 1,
@@ -563,7 +563,7 @@
   "social_engineering": {
     "title": "Social Engineering Defense Quiz",
     "description": "Assess your ability to recognize and defend against social engineering",
-    "icon": "🎭",
+    "icon": "",
     "questions": [
       {
         "id": 1,
@@ -750,7 +750,7 @@
   "two_factor_auth": {
     "title": "Two-Factor Authentication Quiz",
     "description": "Test your knowledge of 2FA/MFA security practices",
-    "icon": "🔐",
+    "icon": "",
     "questions": [
       {
         "id": 1,
@@ -937,7 +937,7 @@
   "malware": {
     "title": "Malware Types & Protection Quiz",
     "description": "Test your understanding of malware types and defense strategies",
-    "icon": "🦠",
+    "icon": "",
     "questions": [
       {
         "id": 1,
@@ -1124,7 +1124,7 @@
   "ransomware": {
     "title": "Ransomware Defense Quiz",
     "description": "Test your knowledge on recognizing, preventing, and recovering from ransomware attacks",
-    "icon": "🔐",
+    "icon": "",
     "questions": [
       {
         "id": 1,
@@ -1311,7 +1311,7 @@
   "vpn_wifi": {
     "title": "VPN & Wi-Fi Security Quiz",
     "description": "Test your knowledge on safe Wi-Fi usage, VPNs, and network security",
-    "icon": "📡",
+    "icon": "",
     "questions": [
       {
         "id": 1,
@@ -1498,7 +1498,7 @@
   "data_privacy": {
     "title": "Data Privacy & Protection Quiz",
     "description": "Test your understanding of personal data protection, privacy rights, and safe data handling",
-    "icon": "🛡️",
+    "icon": "",
     "questions": [
       {
         "id": 1,
@@ -1685,7 +1685,7 @@
   "mobile_security": {
     "title": "Mobile Device Security Quiz",
     "description": "Test your knowledge on securing smartphones and tablets against modern threats",
-    "icon": "📱",
+    "icon": "",
     "questions": [
       {
         "id": 1,
