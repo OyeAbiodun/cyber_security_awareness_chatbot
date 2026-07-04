@@ -9,3 +9,5 @@
 2026-07-04 12:25:16,566 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8212445782:AAGsuyCMJfIn7iniaWBEO6xNHfOSe0YjwVo/getUpdates "HTTP/1.1 200 OK"
 2026-07-04 12:25:26,870 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8212445782:AAGsuyCMJfIn7iniaWBEO6xNHfOSe0YjwVo/getUpdates "HTTP/1.1 200 OK"
 2026-07-04 12:25:37,243 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8212445782:AAGsuyCMJfIn7iniaWBEO6xNHfOSe0YjwVo/getUpdates "HTTP/1.1 200 OK"
+2026-07-04 12:25:47,417 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8212445782:AAGsuyCMJfIn7iniaWBEO6xNHfOSe0YjwVo/getUpdates "HTTP/1.1 200 OK"
+2026-07-04 12:25:54,303 - app.main - INFO - Bot stopped by user
