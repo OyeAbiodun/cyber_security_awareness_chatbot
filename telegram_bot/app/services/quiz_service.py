@@ -115,7 +115,7 @@ class QuizService:
 
         summary = "*Quiz Complete*\n\n"
         summary += f"*{quiz.get('title', 'Quiz')}*\n\n"
-        summary += f"*Final Score: {score}/{total} ({percentage:.0f}%)*\n\n"
+        summary += f"*Final Score: {score}/{total} ({percentage:.1f}%)*\n\n"
 
         if percentage >= 80:
             summary += "Excellent work. You have a strong understanding of this topic."

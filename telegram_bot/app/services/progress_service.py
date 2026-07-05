@@ -131,9 +131,9 @@ class ProgressService:
         """Format progress message for display"""
         msg = "*Your Learning Progress*\n\n"
         msg += "*Statistics:*\n"
-        msg += f"- Messages: {stats['total_messages']}\n"
+        msg += f"- Text Messages: {stats['total_messages']}\n"
         msg += f"- Quizzes Completed: {stats['total_quizzes']}\n"
-        msg += f"- Topics Explored: {stats['completed_topics']}/{stats['total_topics']}\n"
+        msg += f"- Topics Completed: {stats['completed_topics']}/{stats['total_topics']}\n"
         
         if stats['total_quizzes'] > 0:
             msg += f"- Average Score: {stats['average_score']}%\n"
