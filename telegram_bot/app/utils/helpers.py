@@ -18,6 +18,19 @@ def sanitize_markdown(text: str) -> str:
         text = text.replace(char, f'\\{char}')
     return text
 
+def escape_legacy_markdown(text: str) -> str:
+    """
+    Escape only the characters Telegram's legacy parse_mode='Markdown' treats
+    as formatting: _ (italic), * (bold), ` (code), [ (link). Unlike
+    sanitize_markdown (written for MarkdownV2), legacy mode does not support
+    escaping arbitrary characters like '.' or '(' - doing so would print a
+    literal backslash instead of just the character. Use this on any
+    user-supplied or data-file text that will be sent with parse_mode='Markdown'.
+    """
+    for char in ('\\', '_', '*', '`', '['):
+        text = text.replace(char, f'\\{char}')
+    return text
+
 def extract_command_args(text: str) -> Optional[str]:
     """Extract arguments from command text"""
     parts = text.split(maxsplit=1)

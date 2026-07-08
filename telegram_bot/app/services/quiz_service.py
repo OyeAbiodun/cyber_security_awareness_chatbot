@@ -6,13 +6,14 @@ import logging
 
 logger = logging.getLogger(__name__)
 
+
 class QuizService:
     """Service for managing quizzes"""
-    
+
     def __init__(self):
         self.quizzes: Dict = {}
         self.load_quizzes()
-    
+
     def load_quizzes(self):
         """Load quiz data from JSON file"""
         try:
@@ -23,15 +24,15 @@ class QuizService:
         except Exception as e:
             logger.error(f"Error loading quiz data: {e}")
             self.quizzes = {}
-    
+
     def get_quiz(self, topic: str) -> Optional[Dict]:
         """Get quiz data for given topic"""
         return self.quizzes.get(topic)
-    
+
     def get_all_topics(self) -> List[str]:
         """Get list of all quiz topics"""
         return list(self.quizzes.keys())
-    
+
     def get_topic_info(self, topic: str) -> Dict:
         """Get topic metadata"""
         quiz = self.get_quiz(topic)
@@ -43,47 +44,47 @@ class QuizService:
                 'total_questions': len(quiz.get('questions', []))
             }
         return {}
-    
+
     def get_question(self, topic: str, question_id: int) -> Optional[Dict]:
         """Get specific question by ID"""
         quiz = self.get_quiz(topic)
         if not quiz:
             return None
-        
+
         questions = quiz.get('questions', [])
         for q in questions:
             if q.get('id') == question_id:
                 return q
         return None
-    
+
     def get_first_question(self, topic: str) -> Optional[Dict]:
         """Get first question of a quiz"""
         quiz = self.get_quiz(topic)
         if not quiz:
             return None
-        
+
         questions = quiz.get('questions', [])
         return questions[0] if questions else None
-    
+
     def get_next_question(self, topic: str, current_question_id: int) -> Optional[Dict]:
         """Get next question after current one"""
         quiz = self.get_quiz(topic)
         if not quiz:
             return None
-        
+
         questions = quiz.get('questions', [])
         current_index = None
-        
+
         for i, q in enumerate(questions):
             if q.get('id') == current_question_id:
                 current_index = i
                 break
-        
+
         if current_index is not None and current_index + 1 < len(questions):
             return questions[current_index + 1]
-        
+
         return None
-    
+
     def check_answer(self, topic: str, question_id: int, answer_index: int) -> Dict:
         """
         Check if answer is correct
@@ -92,30 +93,32 @@ class QuizService:
         question = self.get_question(topic, question_id)
         if not question:
             return {'correct': False, 'explanation': 'Question not found'}
-        
+
         correct_answer = question.get('correct_answer')
         is_correct = answer_index == correct_answer
-        
+
         return {
             'correct': is_correct,
             'explanation': question.get('explanation', ''),
             'correct_answer': correct_answer
         }
-    
+
     def format_question(self, question: Dict, question_number: int, total: int) -> str:
         """Format question for display"""
         text = f"*Question {question_number}/{total}*\n\n"
         text += f"{question.get('question', '')}\n"
         return text
-    
+
     def get_quiz_summary(self, topic: str, score: int, total: int) -> str:
         """Get formatted quiz summary"""
+        from app.utils.helpers import escape_legacy_markdown
         quiz = self.get_quiz(topic)
         percentage = (score / total * 100) if total > 0 else 0
+        title = escape_legacy_markdown(quiz.get('title', 'Quiz'))
 
         summary = "*Quiz Complete*\n\n"
-        summary += f"*{quiz.get('title', 'Quiz')}*\n\n"
-        summary += f"*Final Score: {score}/{total} ({percentage:.1f}%)*\n\n"
+        summary += f"*{title}*\n\n"
+        summary += f"*Final Score: {score}/{total} ({percentage:.0f}%)*\n\n"
 
         if percentage >= 80:
             summary += "Excellent work. You have a strong understanding of this topic."
@@ -127,6 +130,7 @@ class QuizService:
         summary += "\n\nType /quiz to try another topic."
 
         return summary
+
 
 # Global instance
 quiz_service = QuizService()
